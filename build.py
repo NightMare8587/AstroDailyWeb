@@ -94,6 +94,8 @@ def url(lang, path):  # path: "" (home), "planets/", "planets/sun.html"
 def head(lang, path, title, desc, noindex=False, jsonld=None, crumbs=None):
     t = T[lang]; o = t["other"]; lab = LAB[lang]
     robots = '<meta name="robots" content="noindex">' if noindex else ""
+    if lang == "en" and path == "":  # Meta domain verification: the home page of astrodaily.co.in only
+        robots += '<meta name="facebook-domain-verification" content="edtlj3o4si6vd692kqvg974x3hqts0" />'
     nav = [("", lab["home"]), ("planets/", lab["planets"]), ("rashis/", lab["signs"]), ("guides/", lab["guides"]), ("support.html", lab["support"])]
     menu = "".join(f'<a href="{L(lang)}/{h}"{" aria-current=page" if (h and path.startswith(h)) or (h == "" and path == "") else ""}>{l}</a>' for h, l in nav)
     ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in (jsonld or []))
