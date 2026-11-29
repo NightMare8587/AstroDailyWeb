@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://astrodaily.co.in/sitemap.xml
