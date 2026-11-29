@@ -13,6 +13,7 @@ from texts import DOCS, T
 OUT = Path(__file__).resolve().parent
 SITE = "https://astrodaily.co.in"
 EMAIL = "support@astrodaily.co.in"
+PLAY = {"en": "https://play.google.com/store/apps/details?id=com.consumers.astrodaily&hl=en_IN", "hi": "https://play.google.com/store/apps/details?id=com.consumers.astrodaily&hl=hi"}
 UPDATED = {"en": "29 November 2026", "hi": "29 नवंबर 2026"}
 
 from design import CSS, ELEMENT_HUES, GLYPHS, PLANET_ORBS, VS, constellation, icon, wheel_svg
@@ -29,7 +30,7 @@ LAB = {  # small labels used on the reference pages
             signifies="Signifies", none="none classically", ruler="Ruled by", element="Element", quality="Quality", symbol="Symbol", sun_in="The Sun enters it",
             moon_here="If the Moon was in this sign when you were born, this is your Rashi.", in_app="In AstroDaily", all_planets="All planets", all_signs="All signs",
             nak_name="Nakshatra", nak_lord="Ruled by", house="House", means="What it stands for", tithi="Tithi", koota="Part", pts="Points", looks="What it looks at",
-            related="Related", faq="Questions", prev="Previous", next="Next", cta="Get your own chart in the AstroDaily app. Coming soon to Google Play."),
+            related="Related", faq="Questions", prev="Previous", next="Next", cta="Get your own chart in the AstroDaily app on Google Play."),
  "hi": dict(home="होम", planets="ग्रह", signs="राशियाँ", guides="गाइड", support="सहायता", delete="खाता हटाएँ", privacy="गोपनीयता", terms="शर्तें",
             planets_h="नौ ग्रह (नवग्रह)", planets_p="वैदिक ज्योतिष में नौ ग्रह हैं: सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र, शनि, राहु और केतु। राहु और केतु चंद्र के पात हैं, आकाश के बिंदु, कोई पिंड नहीं। हर ग्रह के अपने विषय, अपनी राशियाँ, और आपके जीवन में अपनी दशा होती है।",
             signs_h="बारह राशियाँ", signs_p="वैदिक ज्योतिष निरयन राशिचक्र का प्रयोग करता है, जो पश्चिमी राशिफलों के सायन राशिचक्र से लगभग 24 अंश पीछे है। आपकी राशि वह है जिसमें जन्म के समय चंद्र था, इसलिए यह अक्सर आपकी पश्चिमी सूर्य राशि से अलग होती है।",
@@ -42,7 +43,7 @@ LAB = {  # small labels used on the reference pages
             signifies="कारकत्व", none="शास्त्रीय रूप से नहीं", ruler="स्वामी", element="तत्व", quality="स्वभाव", symbol="प्रतीक", sun_in="सूर्य इसमें प्रवेश करता है",
             moon_here="यदि आपके जन्म के समय चंद्र इस राशि में था, तो यही आपकी राशि है।", in_app="AstroDaily में", all_planets="सभी ग्रह", all_signs="सभी राशियाँ",
             nak_name="नक्षत्र", nak_lord="स्वामी", house="भाव", means="क्या दर्शाता है", tithi="तिथि", koota="भाग", pts="अंक", looks="क्या देखता है",
-            related="संबंधित", faq="सवाल", prev="पिछली", next="अगली", cta="अपनी कुंडली AstroDaily ऐप में पाएँ। जल्द ही Google Play पर।"),
+            related="संबंधित", faq="सवाल", prev="पिछली", next="अगली", cta="अपनी कुंडली AstroDaily ऐप में पाएँ, Google Play पर।"),
 }
 
 KOOTA = [
@@ -138,7 +139,7 @@ def foot(lang):
 
 
 def cta(lang):
-    return f'<p class="note">{LAB[lang]["cta"]}</p>'
+    return f'<p class="note"><a href="{PLAY[lang]}" rel="noopener">{LAB[lang]["cta"]}</a></p>'
 
 
 def page(lang, path, title, desc, body, crumbs=None, jsonld=None, wide=False, hero=None):
@@ -175,7 +176,7 @@ def home(lang):
           {"@context": "https://schema.org", "@type": "Organization", "name": "AstroDaily", "url": SITE + "/", "email": EMAIL}]
     return head(lang, "", t["home_title"], t["home_desc"], jsonld=ld) + f"""
 <div class="wrap hero"><div><p class="eyebrow">{lab['eyebrow']}</p><h1>{t['h1']}</h1><p class="lead">{t['lead']}</p>
-<div class="cta-row"><span class="btn primary"><span>{t['soon']}<small>{t['soon2']}</small></span></span><a class="btn ghost" href="{l}/guides/">{lab['explore']}</a></div>
+<div class="cta-row"><a class="btn primary" href="{PLAY[lang]}" rel="noopener"><span>{t['soon']}<small>{t['soon2']}</small></span></a><a class="btn ghost" href="{l}/guides/">{lab['explore']}</a></div>
 <div class="chips">{chips}</div></div>
 <div class="art" aria-hidden="false"><div class="wheelbox">{wheel_svg()}</div>{constellation(0, 'c1')}{constellation(2, 'c2')}{constellation(1, 'c3')}
 <span class="orb b1"></span><span class="orb b2"></span><span class="orb b3"></span>
@@ -186,7 +187,7 @@ def home(lang):
 <section><div class="wrap"><div class="sec-head"><h2>{t['feat_h']}</h2><p>{lab['feats_sub']}</p></div><div class="feats">{feats}</div></div></section>
 <section><div class="wrap"><div class="sec-head"><h2>{lab['planets_h']}</h2><p>{lab['planets_strip_p']}</p></div><div class="orbs">{orbs}</div></div></section>
 <section><div class="wrap"><div class="sec-head"><h2>{lab['guides_h']}</h2><p>{lab['guides_p']}</p></div><div class="tiles">{tiles}</div></div></section>
-<section><div class="wrap"><div class="panel"><h2>{t['prem_h']}</h2><p>{t['prem_p']}</p><span class="btn primary" style="margin-top:10px"><span>{t['soon']}<small>{t['soon2']}</small></span></span></div><p class="note">{t['note']}</p></div></section>
+<section><div class="wrap"><div class="panel"><h2>{t['prem_h']}</h2><p>{t['prem_p']}</p><a class="btn primary" style="margin-top:10px" href="{PLAY[lang]}" rel="noopener"><span>{t['soon']}<small>{t['soon2']}</small></span></a></div><p class="note">{t['note']}</p></div></section>
 """ + foot(lang)
 
 

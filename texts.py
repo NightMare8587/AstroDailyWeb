@@ -8,7 +8,7 @@ T = {
   "home_desc": "A calm daily guide from Vedic astrology: your horoscope, birth chart, planet cards, Muhurta, an AI guide and calming sounds. English and Hindi.",
   "h1": "Your calm daily guide, from <span class='glow'>Vedic astrology</span>",
   "lead": "A score for your day, a card for every planet, your birth chart, the better days and times for what matters, and sounds to sleep or focus. In English and Hindi.",
-  "soon": "Coming soon", "soon2": "to Google Play",
+  "soon": "Get the app", "soon2": "on Google Play",
   "feat_h": "What you get",
   "feats": [
    ("Today", "A score for your day across career, money, relationships, health and learning, with a written horoscope."),
@@ -32,7 +32,7 @@ T = {
   "home_desc": "वैदिक ज्योतिष से आपका शांत दैनिक मार्गदर्शन: राशिफल, जन्म कुंडली, ग्रह कार्ड, मुहूर्त, AI गाइड और शांत ध्वनियाँ। हिन्दी और अंग्रेज़ी में।",
   "h1": "आपका शांत दैनिक साथी, <span class='glow'>वैदिक ज्योतिष</span> से",
   "lead": "आपके दिन का स्कोर, हर ग्रह का कार्ड, आपकी जन्म कुंडली, ज़रूरी कामों के लिए बेहतर दिन और समय, और सोने या ध्यान लगाने के लिए ध्वनियाँ। हिन्दी और अंग्रेज़ी में।",
-  "soon": "जल्द आ रहा है", "soon2": "Google Play पर",
+  "soon": "ऐप पाएँ", "soon2": "Google Play पर",
   "feat_h": "आपको क्या मिलता है",
   "feats": [
    ("आज", "करियर, धन, रिश्ते, स्वास्थ्य और पढ़ाई में आपके दिन का स्कोर, और लिखा हुआ राशिफल।"),
