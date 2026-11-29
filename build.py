@@ -14,6 +14,7 @@ OUT = Path(__file__).resolve().parent
 SITE = "https://astrodaily.co.in"
 EMAIL = "support@astrodaily.co.in"
 PLAY = {"en": "https://play.google.com/store/apps/details?id=com.consumers.astrodaily&hl=en_IN", "hi": "https://play.google.com/store/apps/details?id=com.consumers.astrodaily&hl=hi"}
+LASTMOD = "2026-11-29"  # change together with UPDATED when page text changes
 UPDATED = {"en": "29 November 2026", "hi": "29 नवंबर 2026"}
 
 from design import CSS, ELEMENT_HUES, GLYPHS, PLANET_ORBS, VS, constellation, icon, wheel_svg
@@ -117,7 +118,9 @@ def head(lang, path, title, desc, noindex=False, jsonld=None, crumbs=None):
 <link rel="stylesheet" href="/assets/style.css">
 <meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}">
 <meta property="og:type" content="website"><meta property="og:url" content="{url(lang, path)}">
-<meta property="og:image" content="{SITE}/assets/today.jpg"><meta property="og:locale" content="{'hi_IN' if lang == 'hi' else 'en_IN'}">
+<meta property="og:image" content="{SITE}/assets/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AstroDaily: your daily Vedic astrology guide"><meta property="og:site_name" content="AstroDaily"><meta property="og:locale" content="{'hi_IN' if lang == 'hi' else 'en_IN'}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(title)}"><meta name="twitter:description" content="{escape(desc)}"><meta name="twitter:image" content="{SITE}/assets/share.jpg">
 {ld}</head><body>
 <header class="top"><div class="wrap in"><a class="brand" href="{L(lang)}/"><img src="/assets/logo.svg" alt="" width="34" height="34">AstroDaily</a>
 <input type="checkbox" id="nav-toggle" aria-hidden="true"><label class="burger" for="nav-toggle" aria-label="{lab['menu']}">{icon('menu', 28)}</label>
@@ -136,7 +139,7 @@ def foot(lang):
             col("AstroDaily", [("privacy.html", lab["privacy"]), ("terms.html", lab["terms"]), ("support.html", lab["support"]), ("delete-account.html", lab["delete"])]))
     return f"""<footer><div class="wrap"><div class="fcols">{cols}</div>
 <div class="mail"><a href="mailto:{EMAIL}">{EMAIL}</a></div>
-<div>© 2026 AstroDaily · {T[lang]['foot_note']}</div></div></footer></body></html>
+<div>© 2026 AstroDaily · {T[lang]['foot_note']}</div></div></footer><script>(function(){{try{{var q=new URLSearchParams(location.search),o=[];['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(n){{var v=q.get(n);if(v)o.push(n+'='+encodeURIComponent(v))}});if(!o.length)return;var r=encodeURIComponent(o.join('&'));document.querySelectorAll('a[href^="https://play.google.com/store/apps/details"]').forEach(function(a){{a.href+='&referrer='+r}})}}catch(e){{}}}})();</script></body></html>
 """
 
 
@@ -175,7 +178,10 @@ def home(lang):
     tiles = "".join(f'<a class="tile" href="{l}/{g["slug"]}.html"><b>{g["name"][lang]}</b><span>{escape(g["desc"][lang][:92])}…</span></a>' for g in GUIDES)
     chips = "".join(f'<span class="chip">{c}</span>' for c in lab["chips"])
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "AstroDaily", "url": SITE + "/", "inLanguage": lang},
-          {"@context": "https://schema.org", "@type": "Organization", "name": "AstroDaily", "url": SITE + "/", "email": EMAIL}]
+          {"@context": "https://schema.org", "@type": "Organization", "name": "AstroDaily", "url": SITE + "/", "email": EMAIL, "logo": SITE + "/assets/share.jpg"},
+          {"@context": "https://schema.org", "@type": "MobileApplication", "name": "AstroDaily", "operatingSystem": "ANDROID", "applicationCategory": "LifestyleApplication",
+           "inLanguage": ["en", "hi"], "url": SITE + "/", "downloadUrl": PLAY["en"], "image": SITE + "/assets/share.jpg",
+           "description": t["home_desc"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}]
     return head(lang, "", t["home_title"], t["home_desc"], jsonld=ld) + f"""
 <div class="wrap hero"><div><p class="eyebrow">{lab['eyebrow']}</p><h1>{t['h1']}</h1><p class="lead">{t['lead']}</p>
 <div class="cta-row"><a class="btn primary" href="{PLAY[lang]}" rel="noopener"><span>{t['soon']}<small>{t['soon2']}</small></span></a><a class="btn ghost" href="{l}/guides/">{lab['explore']}</a></div>
@@ -349,7 +355,7 @@ def main():
     nf = head("en", "404.html", "Page not found · AstroDaily", "Page not found", noindex=True) + '<main class="doc"><h1>Page not found</h1><p>That page does not exist. <a href="/">Go to the home page</a>.</p></main>' + foot("en")
     write("404.html", nf.replace("/hi/404.html", "/hi/"))
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
-    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
+    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc><lastmod>{LASTMOD}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     write("_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n/assets/*\n  Cache-Control: public, max-age=86400\n")
     print(len(urls), "pages")
 

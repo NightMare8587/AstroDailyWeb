@@ -170,4 +170,94 @@ GUIDES = [
   faq=[(bi("What is brown noise?", "भूरा शोर क्या है?"), bi("A deep, low-pitched hum, like a distant waterfall. Many people find it settling for sleep.", "एक गहरी, धीमे सुर की गुंजन, दूर के झरने जैसी। कई लोगों को यह नींद के लिए सुकून देने वाली लगती है।")),
        (bi("Do the sounds need the internet?", "क्या ध्वनियों के लिए इंटरनेट चाहिए?"), bi("The three scene noises do not. Library recordings are streamed, so they need a connection.", "तीन दृश्यों के शोर के लिए नहीं। लाइब्रेरी की रिकॉर्डिंग स्ट्रीम होती हैं, इसलिए उनके लिए कनेक्शन चाहिए।")),
        (bi("Is it free?", "क्या यह मुफ़्त है?"), bi("The three scenes and the rain recording are free. The rest of the library is part of Premium.", "तीन दृश्य और बारिश की रिकॉर्डिंग मुफ़्त हैं। लाइब्रेरी का बाकी हिस्सा प्रीमियम का है।"))]),
+
+ dict(slug="what-is-retrograde", name=bi("What is a retrograde planet?", "वक्री ग्रह क्या है?"),
+  title=bi("What is a retrograde (vakri) planet? A simple explanation", "वक्री ग्रह क्या है? एक सरल व्याख्या"),
+  desc=bi("What retrograde means, why Mercury, Jupiter and other planets seem to move backwards, how often it happens and how Vedic astrology reads a vakri planet.",
+          "वक्री का अर्थ क्या है, बुध, गुरु और अन्य ग्रह पीछे क्यों चलते दिखते हैं, ऐसा कितनी बार होता है और वैदिक ज्योतिष वक्री ग्रह को कैसे देखता है।"),
+  intro=bi("Sometimes a planet seems to stop in the sky, slide backwards for a few weeks, and then move forward again. That is called retrograde, or vakri in Sanskrit.",
+           "कभी-कभी कोई ग्रह आकाश में रुकता दिखता है, कुछ हफ़्तों तक पीछे खिसकता है और फिर आगे बढ़ने लगता है। इसे वक्री कहते हैं।"),
+  sections=[
+   (bi("What retrograde really means", "वक्री का असली अर्थ"), bi(
+     "<p>A planet does not actually turn around. Seen from the Earth, which is also moving round the Sun, a planet can look as if it is going backwards for a while, like a slower car that seems to slip back when you overtake it. The astronomy is simple; the pause, the slide back and the restart are all part of one smooth motion.</p><p>When the planet seems to move backwards it is <b>vakri</b> (retrograde). When it goes back to its normal forward motion it is <b>margi</b> (direct). The days when it changes are called its stations, and in AstroDaily they appear on the Sky page as \"turns retrograde\" and \"turns direct\".</p>",
+     "<p>ग्रह वास्तव में उलटा नहीं मुड़ता। पृथ्वी से देखने पर, जो खुद भी सूर्य का चक्कर लगा रही है, कोई ग्रह कुछ समय के लिए पीछे जाता दिख सकता है, जैसे ओवरटेक करने पर धीमी गाड़ी पीछे खिसकती लगती है। खगोल सरल है; रुकना, पीछे खिसकना और फिर चलना, सब एक ही सहज गति का हिस्सा हैं।</p><p>जब ग्रह पीछे चलता दिखता है तो वह <b>वक्री</b> होता है। जब वह फिर सामान्य आगे की गति में आता है तो <b>मार्गी</b> कहलाता है। बदलाव के दिनों को उसकी स्थिति-परिवर्तन के दिन कहते हैं, और AstroDaily में वे आकाश पेज पर \"वक्री होता है\" और \"मार्गी होता है\" के रूप में दिखते हैं।</p>")),
+   (bi("Which planets go retrograde, and how often", "कौन-से ग्रह वक्री होते हैं और कितनी बार"), bi(
+     "<ul><li><b>Mercury:</b> about three times a year, for roughly three weeks each time.</li><li><b>Venus:</b> about once in 18 months, for roughly six weeks.</li><li><b>Mars:</b> about once in two years, for roughly two months.</li><li><b>Jupiter:</b> once a year, for roughly four months.</li><li><b>Saturn:</b> once a year, for roughly four and a half months.</li><li><b>The Sun and the Moon</b> never go retrograde.</li><li><b>Rahu and Ketu</b> always move backwards. See <a href=\"{L}/rahu-and-ketu.html\">Rahu and Ketu</a>.</li></ul><p>These are rounded figures; the exact dates change each year.</p>",
+     "<ul><li><b>बुध:</b> साल में लगभग तीन बार, हर बार करीब तीन हफ़्ते।</li><li><b>शुक्र:</b> लगभग 18 महीने में एक बार, करीब छह हफ़्ते।</li><li><b>मंगल:</b> लगभग दो साल में एक बार, करीब दो महीने।</li><li><b>गुरु:</b> साल में एक बार, करीब चार महीने।</li><li><b>शनि:</b> साल में एक बार, करीब साढ़े चार महीने।</li><li><b>सूर्य और चंद्र</b> कभी वक्री नहीं होते।</li><li><b>राहु और केतु</b> हमेशा पीछे की ओर चलते हैं। देखें <a href=\"{L}/rahu-and-ketu.html\">राहु और केतु</a>।</li></ul><p>ये मोटे आँकड़े हैं; सही तारीख़ें हर साल बदलती हैं।</p>")),
+   (bi("How Vedic astrology reads a vakri planet", "वैदिक ज्योतिष वक्री ग्रह को कैसे देखता है"), bi(
+     "<p>Traditions differ, and astrologers do not all agree. A common reading is that a retrograde planet turns its themes inward: things connected with that planet come back for review, repair or a second look. Classical texts also say a vakri planet gains \"motional strength\" (cheshta bala), so it is not simply \"bad\".</p><p>Mercury retrograde is the best known. Mercury is linked with talking, travel, contracts and technology, so the popular advice is to double-check messages and plans, and to avoid rushing into new commitments.</p>",
+     "<p>परंपराएँ अलग-अलग हैं और सभी ज्योतिषी एकमत नहीं हैं। एक आम समझ यह है कि वक्री ग्रह अपने विषयों को भीतर की ओर मोड़ता है: उस ग्रह से जुड़ी बातें समीक्षा, सुधार या दूसरी नज़र के लिए लौटती हैं। शास्त्रीय ग्रंथ यह भी कहते हैं कि वक्री ग्रह को \"चेष्टा बल\" मिलता है, इसलिए वह केवल \"बुरा\" नहीं माना जाता।</p><p>बुध का वक्री होना सबसे प्रसिद्ध है। बुध का संबंध बातचीत, यात्रा, अनुबंध और तकनीक से माना जाता है, इसलिए आम सलाह है कि संदेश और योजनाएँ दोबारा जाँचें और नई प्रतिबद्धताओं में जल्दबाज़ी न करें।</p>")),
+   (bi("How to use it in daily life", "रोज़ के जीवन में इसका उपयोग"), bi(
+     "<ul><li>Use it as a prompt to <b>review, finish and tidy</b> rather than to start big new things.</li><li>Check details twice: dates, names, numbers.</li><li>Do not fear it. Millions of people go through every retrograde without trouble.</li><li>Remember that a house matters too: a retrograde planet affects the part of life in the house where it sits in your chart. AstroDaily shows that house on the Sky page.</li></ul>",
+     "<ul><li>इसे नई बड़ी चीज़ें शुरू करने के बजाय <b>समीक्षा करने, पूरा करने और सँवारने</b> के संकेत की तरह लें।</li><li>ब्योरे दो बार जाँचें: तारीख़ें, नाम, संख्याएँ।</li><li>इससे डरें नहीं। हर वक्री दौर से करोड़ों लोग बिना परेशानी के गुज़रते हैं।</li><li>याद रखें कि भाव भी मायने रखता है: वक्री ग्रह आपकी कुंडली में जिस भाव में है, उसी क्षेत्र पर असर माना जाता है। AstroDaily आकाश पेज पर वह भाव दिखाता है।</li></ul>")),
+  ],
+  faq=[(bi("Is a retrograde planet bad?", "क्या वक्री ग्रह बुरा होता है?"),
+        bi("Not by itself. Tradition says a retrograde planet turns inward and gains motional strength. It is more about slowing down and reviewing than about bad luck.", "अपने आप में नहीं। परंपरा कहती है कि वक्री ग्रह भीतर की ओर मुड़ता है और उसे चेष्टा बल मिलता है। यह दुर्भाग्य से ज़्यादा धीमे होने और समीक्षा करने की बात है।")),
+       (bi("Does the planet really go backwards?", "क्या ग्रह सच में पीछे चलता है?"),
+        bi("No. It only looks that way from the Earth, because the Earth and the planet move at different speeds.", "नहीं। यह केवल पृथ्वी से ऐसा दिखता है, क्योंकि पृथ्वी और ग्रह की गति अलग-अलग है।")),
+       (bi("How often is Mercury retrograde?", "बुध कितनी बार वक्री होता है?"),
+        bi("About three times a year, each for roughly three weeks.", "साल में लगभग तीन बार, हर बार करीब तीन हफ़्ते।")),
+       (bi("Where can I see the next retrograde dates?", "अगली वक्री तारीख़ें कहाँ देख सकता हूँ?"),
+        bi("In the Sky page of the AstroDaily app, which lists the next 60 days of sign changes, retrogrades and new and full moons, with the house each one falls in for you.", "AstroDaily ऐप के आकाश पेज में, जो अगले 60 दिनों के राशि परिवर्तन, वक्री और अमावस्या-पूर्णिमा की सूची देता है, साथ में यह भी कि हर एक आपके लिए किस भाव में पड़ता है।"))]),
+
+ dict(slug="rahu-and-ketu", name=bi("Rahu and Ketu", "राहु और केतु"),
+  title=bi("Rahu and Ketu explained: the lunar nodes in Vedic astrology", "राहु और केतु: वैदिक ज्योतिष में चंद्र नोड्स की सरल व्याख्या"),
+  desc=bi("What Rahu and Ketu are, why they are called shadow planets, how long they stay in each sign, their link to eclipses and what each means in a birth chart.",
+          "राहु और केतु क्या हैं, उन्हें छाया ग्रह क्यों कहते हैं, वे हर राशि में कितना रहते हैं, ग्रहण से उनका संबंध और जन्म कुंडली में हर एक का अर्थ।"),
+  intro=bi("Rahu and Ketu are not stars or planets you can see. They are two points in the sky, always opposite each other, and they matter a great deal in Vedic astrology.",
+           "राहु और केतु ऐसे तारे या ग्रह नहीं हैं जिन्हें आप देख सकें। वे आकाश के दो बिंदु हैं, जो हमेशा एक-दूसरे के सामने रहते हैं, और वैदिक ज्योतिष में उनका बहुत महत्व है।"),
+  sections=[
+   (bi("What they are", "वे क्या हैं"), bi(
+     "<p>The Moon's path round the Earth is tilted a little compared with the Earth's path round the Sun. The two paths cross at two points. The place where the Moon crosses going north is <b>Rahu</b> (the north node) and the opposite point, where it crosses going south, is <b>Ketu</b> (the south node).</p><p>Because they are points and not bodies, they are called <b>chhaya grahas</b>, \"shadow planets\". Ketu is always exactly opposite Rahu.</p>",
+     "<p>चंद्र का पृथ्वी के चारों ओर का पथ पृथ्वी के सूर्य के चारों ओर के पथ से थोड़ा झुका हुआ है। दोनों पथ दो बिंदुओं पर कटते हैं। जहाँ चंद्र उत्तर की ओर जाते हुए पथ को काटता है वह <b>राहु</b> (उत्तरी नोड) है, और उसके ठीक सामने का बिंदु, जहाँ चंद्र दक्षिण की ओर जाते हुए काटता है, <b>केतु</b> (दक्षिणी नोड) है।</p><p>चूँकि वे पिंड नहीं बल्कि बिंदु हैं, उन्हें <b>छाया ग्रह</b> कहा जाता है। केतु हमेशा राहु के ठीक सामने रहता है।</p>")),
+   (bi("How they move", "वे कैसे चलते हैं"), bi(
+     "<ul><li>They always move <b>backwards</b> through the signs.</li><li>Each stays in a sign for about <b>18 months</b>.</li><li>A full trip round all 12 signs takes about <b>18.6 years</b>.</li></ul><p>You can see the next change of sign in the Sky page of AstroDaily.</p>",
+     "<ul><li>वे राशियों में हमेशा <b>पीछे की ओर</b> चलते हैं।</li><li>हर एक किसी राशि में लगभग <b>18 महीने</b> रहता है।</li><li>सभी 12 राशियों का पूरा चक्कर लगभग <b>18.6 साल</b> में होता है।</li></ul><p>अगली राशि बदलने की तारीख़ आप AstroDaily के आकाश पेज में देख सकते हैं।</p>")),
+   (bi("Rahu, Ketu and eclipses", "राहु, केतु और ग्रहण"), bi(
+     "<p>A solar eclipse happens at a New Moon, and a lunar eclipse at a Full Moon, only when the Moon is close to Rahu or Ketu. That is why, in the old stories, Rahu and Ketu \"swallow\" the Sun and the Moon.</p>",
+     "<p>सूर्य ग्रहण अमावस्या पर और चंद्र ग्रहण पूर्णिमा पर तभी होता है जब चंद्र राहु या केतु के पास हो। इसीलिए पुरानी कथाओं में राहु और केतु सूर्य और चंद्र को \"निगलते\" हैं।</p>")),
+   (bi("What each stands for in a chart", "कुंडली में हर एक का प्रतीक"), bi(
+     "<ul><li><b>Rahu:</b> hunger, ambition, the new and the unusual, foreign things, technology and sudden change.</li><li><b>Ketu:</b> detachment, letting go, inner life and patterns carried from the past.</li></ul><p>In your chart each one sits in a sign and a house, and that house shows where its themes are strongest for you. Both also have a period in the Vimshottari dasha system: Rahu's lasts 18 years and Ketu's 7. A difficult-sounding period is not a verdict; it is a theme to work with. See also <a href=\"{L}/planets/rahu.html\">Rahu</a>, <a href=\"{L}/planets/ketu.html\">Ketu</a> and <a href=\"{L}/yogas-doshas.html\">yogas and doshas</a>.</p>",
+     "<ul><li><b>राहु:</b> भूख, महत्वाकांक्षा, नया और अनोखा, विदेशी चीज़ें, तकनीक और अचानक बदलाव।</li><li><b>केतु:</b> वैराग्य, छोड़ना, भीतर का जीवन और अतीत से चले आ रहे पैटर्न।</li></ul><p>आपकी कुंडली में हर एक किसी राशि और भाव में बैठा है, और वह भाव बताता है कि उसके विषय आपके लिए कहाँ सबसे प्रबल हैं। दोनों की विंशोत्तरी दशा भी होती है: राहु की 18 साल और केतु की 7 साल। कठिन सुनाई देने वाली दशा फ़ैसला नहीं है; वह एक विषय है जिस पर काम किया जा सकता है। देखें <a href=\"{L}/planets/rahu.html\">राहु</a>, <a href=\"{L}/planets/ketu.html\">केतु</a> और <a href=\"{L}/yogas-doshas.html\">योग और दोष</a>।</p>")),
+  ],
+  faq=[(bi("Are Rahu and Ketu real planets?", "क्या राहु और केतु असली ग्रह हैं?"),
+        bi("No. They are mathematical points where the Moon's path crosses the Sun's path. Astrology treats them as planets because of their effects.", "नहीं। वे वे गणितीय बिंदु हैं जहाँ चंद्र का पथ सूर्य के पथ को काटता है। ज्योतिष उनके प्रभाव के कारण उन्हें ग्रह मानता है।")),
+       (bi("How long does Rahu stay in a sign?", "राहु एक राशि में कितना रहता है?"),
+        bi("About 18 months, moving backwards through the zodiac.", "लगभग 18 महीने, राशिचक्र में पीछे की ओर चलते हुए।")),
+       (bi("Is Rahu dasha bad?", "क्या राहु की दशा बुरी होती है?"),
+        bi("Not necessarily. It lasts 18 years and is described as a time of ambition, change and learning, which can bring both gains and restlessness. The details depend on your whole chart.", "ज़रूरी नहीं। यह 18 साल चलती है और इसे महत्वाकांक्षा, बदलाव और सीख का समय बताया जाता है, जिसमें लाभ और बेचैनी दोनों हो सकते हैं। ब्योरे आपकी पूरी कुंडली पर निर्भर हैं।"))]),
+
+ dict(slug="how-to-read-your-kundli", name=bi("How to read your Kundli", "अपनी कुंडली कैसे पढ़ें"),
+  title=bi("How to read your Kundli: a step-by-step guide for beginners", "अपनी कुंडली कैसे पढ़ें: शुरुआती लोगों के लिए चरण-दर-चरण गाइड"),
+  desc=bi("A beginner's guide to reading a Vedic birth chart: Lagna, the 12 houses, Moon sign, planets, dasha and yogas, with North and South Indian chart styles.",
+          "वैदिक जन्म कुंडली पढ़ने की शुरुआती गाइड: लग्न, 12 भाव, चंद्र राशि, ग्रह, दशा और योग, उत्तर और दक्षिण भारतीय शैली के साथ।"),
+  intro=bi("A Kundli looks like a puzzle at first. Read it in this order and it becomes a story: who you are, where each part of life sits, and what period you are in.",
+           "कुंडली पहली नज़र में पहेली लगती है। इसे इस क्रम में पढ़ें तो यह एक कहानी बन जाती है: आप कौन हैं, जीवन का हर हिस्सा कहाँ है और आप किस दौर में हैं।"),
+  sections=[
+   (bi("Step 1: Find your Lagna", "चरण 1: अपना लग्न खोजें"), bi(
+     "<p>The Lagna (ascendant) is the sign rising on the eastern horizon at the moment and place you were born. It is the first house and the starting point of the whole chart. It changes about every two hours, which is why an exact birth time matters.</p>",
+     "<p>लग्न वह राशि है जो आपके जन्म के क्षण और स्थान पर पूर्वी क्षितिज पर उदित थी। यह पहला भाव है और पूरी कुंडली की शुरुआत। यह लगभग हर दो घंटे में बदलता है, इसलिए जन्म का सही समय मायने रखता है।</p>")),
+   (bi("Step 2: Learn the 12 houses", "चरण 2: 12 भाव समझें"), "HOUSES"),
+   (bi("Step 3: Note your Moon sign and nakshatra", "चरण 3: अपनी चंद्र राशि और नक्षत्र देखें"), bi(
+     "<p>Your Moon sign (Rashi) and birth star (nakshatra) describe your mind and feelings. Daily horoscopes in the Vedic style follow your Moon sign. If you only know your date of birth and not the time, the Moon sign is usually still right, except on days when the Moon changes sign.</p>",
+     "<p>आपकी चंद्र राशि और जन्म नक्षत्र आपके मन और भावनाओं को बताते हैं। वैदिक शैली का दैनिक राशिफल आपकी चंद्र राशि का अनुसरण करता है। यदि आपको केवल जन्म तिथि पता है, समय नहीं, तो चंद्र राशि आमतौर पर फिर भी सही रहती है, सिवाय उन दिनों के जब चंद्र राशि बदलता है।</p>")),
+   (bi("Step 4: Place the planets", "चरण 4: ग्रहों को रखें"), bi(
+     "<p>For each of the nine planets, ask two things: <b>which sign</b> is it in (its style and strength) and <b>which house</b> (the part of life it works on). A planet in its own sign or its sign of exaltation is described as strong; in its sign of debilitation as having to work harder.</p>",
+     "<p>नौ ग्रहों में से हर एक के लिए दो बातें पूछें: वह <b>किस राशि</b> में है (उसकी शैली और बल) और <b>किस भाव</b> में (जीवन का वह हिस्सा जिस पर वह काम करता है)। अपनी राशि या उच्च राशि में बैठा ग्रह मज़बूत बताया जाता है; नीच राशि में उसे ज़्यादा मेहनत करनी पड़ती है।</p>")),
+   (bi("Step 5: Check your dasha", "चरण 5: अपनी दशा देखें"), bi(
+     "<p>The Vimshottari dasha is a calendar of planetary periods based on your Moon's nakshatra. The planet ruling your current main period (mahadasha) and sub-period (antardasha) colours the themes of this phase of life.</p>",
+     "<p>विंशोत्तरी दशा आपके चंद्र नक्षत्र पर आधारित ग्रहों के कालखंडों का कैलेंडर है। आपकी वर्तमान महादशा और अंतर्दशा का स्वामी ग्रह जीवन के इस दौर के विषयों को रंग देता है।</p>")),
+   (bi("Step 6: Look for yogas, then divisional charts", "चरण 6: योग देखें, फिर विभागीय कुंडलियाँ"), bi(
+     "<p>Yogas are combinations of planets that traditions describe in detail (see <a href=\"{L}/yogas-doshas.html\">yogas and doshas</a>). Divisional charts such as the Navamsa (D9) look at one area, like partnership, more closely. Beginners can leave these until steps 1 to 5 feel natural.</p>",
+     "<p>योग ग्रहों के वे संयोजन हैं जिनका परंपराओं में विस्तार से वर्णन है (देखें <a href=\"{L}/yogas-doshas.html\">योग और दोष</a>)। नवांश (D9) जैसी विभागीय कुंडलियाँ किसी एक क्षेत्र, जैसे साझेदारी, को ज़्यादा बारीकी से देखती हैं। शुरुआती लोग इन्हें तब तक छोड़ सकते हैं जब तक चरण 1 से 5 सहज न लगें।</p>")),
+   (bi("North and South Indian chart styles", "उत्तर और दक्षिण भारतीय कुंडली शैली"), bi(
+     "<ul><li><b>North Indian:</b> a diamond. The houses stay in fixed places and the signs move round. The top middle box is always the first house.</li><li><b>South Indian:</b> a grid. The signs stay in fixed boxes and the Lagna is marked.</li></ul><p>They show the same chart. AstroDaily lets you choose the style you prefer.</p>",
+     "<ul><li><b>उत्तर भारतीय:</b> हीरे की आकृति। भाव निश्चित जगह पर रहते हैं और राशियाँ घूमती हैं। ऊपर के बीच का खाना हमेशा पहला भाव होता है।</li><li><b>दक्षिण भारतीय:</b> ग्रिड। राशियाँ निश्चित खानों में रहती हैं और लग्न पर निशान लगा होता है।</li></ul><p>दोनों एक ही कुंडली दिखाती हैं। AstroDaily में आप अपनी पसंद की शैली चुन सकते हैं।</p>")),
+  ],
+  faq=[(bi("Do I need my exact birth time?", "क्या मुझे जन्म का सही समय चाहिए?"),
+        bi("For the Lagna, the houses and the divisional charts, yes. Without it AstroDaily can still show your Moon sign and a Moon-based day.", "लग्न, भाव और विभागीय कुंडलियों के लिए हाँ। इसके बिना भी AstroDaily आपकी चंद्र राशि और चंद्र-आधारित दिन दिखा सकता है।")),
+       (bi("Which chart style should I use?", "मुझे कौन-सी शैली चुननी चाहिए?"),
+        bi("Use the one you grew up with. Both show the same information.", "वह जिसके साथ आप बड़े हुए हैं। दोनों में एक ही जानकारी है।")),
+       (bi("Can I read my own chart without an astrologer?", "क्या मैं ज्योतिषी के बिना अपनी कुंडली पढ़ सकता हूँ?"),
+        bi("You can learn the basics and use it for reflection. For big life decisions, do not rely on any chart alone.", "आप मूल बातें सीखकर इसे चिंतन के लिए उपयोग कर सकते हैं। जीवन के बड़े फ़ैसलों के लिए किसी भी कुंडली पर अकेले भरोसा न करें।"))]),
 ]
