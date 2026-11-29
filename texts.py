@@ -63,17 +63,19 @@ DOCS = {
 <li><b>Reminders:</b> if you turn on daily reminders, your reminder time and your phone's notification token.</li>
 <li><b>Subscription:</b> your plan, when it ends, whether it renews, and the store's purchase token. Google Play takes the payment; we never see or hold your card details.</li>
 <li><b>Consent:</b> which version of these terms you agreed to, and when.</li>
+<li><b>Usage and crashes:</b> which screens and features you use (for example opening a tab or playing a sound), your language, whether you have Premium, and crash reports with your phone model and Android version. This never includes your name, birth details, chat messages or advertising ID, and it is collected only after you sign in and agree to these terms.</li>
 </ul>
 <p>We do not store your IP address (it is used briefly in memory to limit abuse).</p>
 
 <h2>Why</h2>
-<p>To sign you in, work out your Moon sign and chart, write your daily card, send reminders you asked for, answer your chat questions, give you the Premium features you paid for, and improve the rules and wording.</p>
+<p>To sign you in, work out your Moon sign and chart, write your daily card, send reminders you asked for, answer your chat questions, give you the Premium features you paid for, find and fix crashes, see which features are used, and improve the rules and wording.</p>
 
 <h2>Who else sees it</h2>
 <ul>
 <li><b>Nobody else sees your birth details.</b> We do not sell your data and we show no ads.</li>
 <li><b>Google</b> handles sign-in and payments (Google Play). It also runs the AI model (Gemini) that writes chat answers. Your chat message and the recent conversation go to Gemini, together with a short summary of your day and chart (Moon sign, birth star, ascendant, current period, today's score and times, and your city). We do <b>not</b> send your name, email, birth date, birth time or coordinates.</li>
 <li><b>Google (Firebase)</b> delivers push notifications if you turn them on.</li>
+<li><b>Google (Firebase Analytics and Crashlytics)</b> receives that usage and crash information.</li>
 <li><b>Railway</b> hosts our servers and database. Data may be stored outside India.</li>
 <li><b>GitHub</b> hosts the sound files. When a sound loads, GitHub can see your device's IP address, as with any web file.</li>
 <li>Messages about self-harm are never sent to the model. They get a fixed reply with the Tele-MANAS helpline.</li>
@@ -182,17 +184,19 @@ DOCS = {
 <li><b>रिमाइंडर:</b> यदि आप दैनिक रिमाइंडर चालू करते हैं, तो आपका रिमाइंडर समय और आपके फ़ोन का नोटिफ़िकेशन टोकन।</li>
 <li><b>सदस्यता:</b> आपकी योजना, वह कब समाप्त होती है, क्या वह नवीनीकृत होती है, और स्टोर का खरीद टोकन। भुगतान Google Play लेता है; हम आपके कार्ड का विवरण न देखते हैं, न रखते हैं।</li>
 <li><b>सहमति:</b> आपने इन शर्तों के किस संस्करण पर सहमति दी, और कब।</li>
+<li><b>उपयोग और क्रैश:</b> आप कौन-सी स्क्रीन और सुविधाएँ इस्तेमाल करते हैं (जैसे कोई टैब खोलना या ध्वनि बजाना), आपकी भाषा, क्या आपके पास प्रीमियम है, और आपके फ़ोन के मॉडल व Android संस्करण के साथ क्रैश रिपोर्ट। इसमें आपका नाम, जन्म जानकारी, चैट संदेश या विज्ञापन आईडी कभी शामिल नहीं होते, और यह केवल साइन-इन करने और इन शर्तों पर सहमति देने के बाद इकट्ठा होता है।</li>
 </ul>
 <p>हम आपका IP पता संग्रहीत नहीं करते (दुरुपयोग रोकने के लिए उसे केवल थोड़ी देर मेमोरी में इस्तेमाल किया जाता है)।</p>
 
 <h2>क्यों</h2>
-<p>आपको साइन-इन कराने, आपकी चंद्र राशि और कुंडली निकालने, आपका दैनिक कार्ड लिखने, आपके माँगे रिमाइंडर भेजने, आपके चैट सवालों का जवाब देने, आपके खरीदे प्रीमियम फ़ीचर देने, और नियमों व शब्दों को बेहतर बनाने के लिए।</p>
+<p>आपको साइन-इन कराने, आपकी चंद्र राशि और कुंडली निकालने, आपका दैनिक कार्ड लिखने, आपके माँगे रिमाइंडर भेजने, आपके चैट सवालों का जवाब देने, आपके खरीदे प्रीमियम फ़ीचर देने, क्रैश ढूँढकर ठीक करने, यह देखने कि कौन-सी सुविधाएँ इस्तेमाल होती हैं, और नियमों व शब्दों को बेहतर बनाने के लिए।</p>
 
 <h2>और कौन देखता है</h2>
 <ul>
 <li><b>आपकी जन्म जानकारी कोई और नहीं देखता।</b> हम आपका डेटा बेचते नहीं और कोई विज्ञापन नहीं दिखाते।</li>
 <li><b>Google</b> साइन-इन और भुगतान (Google Play) संभालता है। वही AI मॉडल (Gemini) भी चलाता है जो चैट के जवाब लिखता है। आपका चैट संदेश और हाल की बातचीत, आपके दिन और कुंडली के एक छोटे सार (चंद्र राशि, जन्म नक्षत्र, लग्न, वर्तमान दशा, आज का स्कोर और समय, और आपका शहर) के साथ Gemini को जाते हैं। हम आपका नाम, ईमेल, जन्म तिथि, जन्म समय या निर्देशांक <b>नहीं</b> भेजते।</li>
 <li><b>Google (Firebase)</b> आपके चालू करने पर पुश नोटिफ़िकेशन पहुँचाता है।</li>
+<li><b>Google (Firebase Analytics और Crashlytics)</b> को यह उपयोग और क्रैश जानकारी मिलती है।</li>
 <li><b>Railway</b> हमारे सर्वर और डेटाबेस होस्ट करता है। डेटा भारत के बाहर भी संग्रहीत हो सकता है।</li>
 <li><b>GitHub</b> ध्वनि फ़ाइलें होस्ट करता है। कोई ध्वनि लोड होने पर, किसी भी वेब फ़ाइल की तरह, GitHub आपके डिवाइस का IP पता देख सकता है।</li>
 <li>खुद को नुकसान पहुँचाने से जुड़े संदेश कभी मॉडल को नहीं भेजे जाते। उन्हें Tele-MANAS हेल्पलाइन के साथ एक तय जवाब मिलता है।</li>
