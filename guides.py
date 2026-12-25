@@ -129,26 +129,47 @@ GUIDES = [
        (bi("Why do festival dates differ between calendars?", "अलग-अलग कैलेंडरों में त्योहारों की तिथि अलग क्यों होती है?"), bi("Regions count months differently and apply different rules when a tithi spans two days. AstroDaily follows one clear method and notes where traditions differ.", "क्षेत्र मासों को अलग ढंग से गिनते हैं और जब कोई तिथि दो दिनों में फैली हो तो अलग नियम लगाते हैं। AstroDaily एक स्पष्ट पद्धति अपनाता है और जहाँ परंपराएँ अलग हैं वहाँ बताता है।")),
        (bi("Is the panchang the same everywhere?", "क्या पंचांग हर जगह एक जैसा है?"), bi("Tithi and nakshatra change at the same moment everywhere, but sunrise and local time differ by city, which moves the day a tithi is counted on.", "तिथि और नक्षत्र हर जगह एक ही क्षण पर बदलते हैं, पर सूर्योदय और स्थानीय समय शहर के अनुसार अलग होते हैं, जिससे तिथि किस दिन गिनी जाएगी वह बदल सकता है।"))]),
 
- dict(slug="ask-ai-astrologer", name=bi("Ask the AI guide", "AI गाइड से पूछें"),
-  title=bi("Ask the AI astrology guide about your chart and your day", "अपनी कुंडली और दिन के बारे में AI ज्योतिष गाइड से पूछें"),
-  desc=bi("Chat with AstroDaily's AI guide in English or Hindi. It answers from your chart and today's planetary facts, and it is an AI, not an astrologer.",
-          "AstroDaily के AI गाइड से हिन्दी या अंग्रेज़ी में चैट करें। यह आपकी कुंडली और आज के ग्रह-तथ्यों से जवाब देता है, और यह एक AI है, ज्योतिषी नहीं।"),
-  intro=bi("The Ask tab is a chat where you can put a question about your chart or your day and get a calm, plain answer.",
-           "Ask टैब एक चैट है जिसमें आप अपनी कुंडली या दिन के बारे में सवाल पूछ सकते हैं और शांत, सरल जवाब पा सकते हैं।"),
+ dict(slug="ask-ai-astrologer", name=bi("Ask Dhruv", "Dhruv से पूछें"),
+  title=bi("Ask Dhruv, the AI astrologer, about your chart and your day", "अपनी कुंडली और दिन के बारे में Dhruv, AI ज्योतिषी से पूछें"),
+  desc=bi("Chat with Dhruv, AstroDaily's AI astrologer, in English or Hindi. Dhruv answers from your chart and today's planetary facts, and is an AI, not a person.",
+          "AstroDaily के AI ज्योतिषी Dhruv से हिन्दी या अंग्रेज़ी में चैट करें। Dhruv आपकी कुंडली और आज के ग्रह-तथ्यों से जवाब देता है, और वह एक AI है, कोई व्यक्ति नहीं।"),
+  intro=bi("The Dhruv tab is a chat where you can put a question about your chart or your day and get a calm, plain answer.",
+           "Dhruv टैब एक चैट है जिसमें आप अपनी कुंडली या दिन के बारे में सवाल पूछ सकते हैं और शांत, सरल जवाब पा सकते हैं।"),
   sections=[
-   (bi("How it answers", "यह कैसे जवाब देता है"), bi(
-     "<p>The app first works out the facts about your chart and the day: your Moon sign, birth star, Lagna, running period, today's score and times. The AI then writes an answer from those facts. It is told to be gentle, to avoid frightening words, and never to predict a death, illness, or a fixed outcome.</p>",
-     "<p>ऐप पहले आपकी कुंडली और दिन के तथ्य निकालता है: आपकी चंद्र राशि, जन्म नक्षत्र, लग्न, चल रही दशा, आज का स्कोर और समय। फिर AI उन्हीं तथ्यों से जवाब लिखता है। उसे कोमल रहने, डरावने शब्दों से बचने, और कभी मृत्यु, बीमारी या तय परिणाम की भविष्यवाणी न करने को कहा गया है।</p>")),
-   (bi("What it can and cannot do", "यह क्या कर सकता है और क्या नहीं"), bi(
-     "<ul><li>It can explain a planet, a house or a period in your chart, and what today may feel like.</li><li>It can answer in English or Hindi, and keeps a conversation going.</li><li>It is an AI. It can make mistakes, and it is not a replacement for a person.</li><li>It gives no medical, legal or financial advice.</li><li>If you write about harming yourself, the message is not sent to the AI. You get a fixed reply with the Tele-MANAS helpline, 14416.</li></ul>",
-     "<ul><li>यह आपकी कुंडली के किसी ग्रह, भाव या दशा को समझा सकता है, और बता सकता है कि आज कैसा लग सकता है।</li><li>यह हिन्दी या अंग्रेज़ी में जवाब दे सकता है, और बातचीत जारी रखता है।</li><li>यह एक AI है। इससे गलतियाँ हो सकती हैं, और यह किसी व्यक्ति का विकल्प नहीं है।</li><li>यह कोई चिकित्सा, कानूनी या वित्तीय सलाह नहीं देता।</li><li>यदि आप खुद को नुकसान पहुँचाने के बारे में लिखते हैं, तो वह संदेश AI को नहीं भेजा जाता। आपको Tele-MANAS हेल्पलाइन, 14416, के साथ एक तय जवाब मिलता है।</li></ul>")),
+   (bi("How Dhruv answers", "Dhruv कैसे जवाब देता है"), bi(
+     "<p>The app first works out the facts about your chart and the day: your Moon sign, birth star, Lagna, running period, today's score and times. Dhruv, an AI, then writes an answer from those facts. It is told to be gentle, to avoid frightening words, and never to predict a death, illness, or a fixed outcome.</p>",
+     "<p>ऐप पहले आपकी कुंडली और दिन के तथ्य निकालता है: आपकी चंद्र राशि, जन्म नक्षत्र, लग्न, चल रही दशा, आज का स्कोर और समय। फिर AI, Dhruv, उन्हीं तथ्यों से जवाब लिखता है। उसे कोमल रहने, डरावने शब्दों से बचने, और कभी मृत्यु, बीमारी या तय परिणाम की भविष्यवाणी न करने को कहा गया है।</p>")),
+   (bi("What Dhruv can and cannot do", "Dhruv क्या कर सकता है और क्या नहीं"), bi(
+     "<ul><li>Dhruv can explain a planet, a house or a period in your chart, and what today may feel like.</li><li>Dhruv can answer in English or Hindi, and keeps a conversation going.</li><li>Dhruv is an AI. It can make mistakes, and is not a replacement for a person.</li><li>Dhruv gives no medical, legal or financial advice.</li><li>If you write about harming yourself, the message is not sent to the AI. You get a fixed reply with the Tele-MANAS helpline, 14416.</li></ul>",
+     "<ul><li>Dhruv आपकी कुंडली के किसी ग्रह, भाव या दशा को समझा सकता है, और बता सकता है कि आज कैसा लग सकता है।</li><li>Dhruv हिन्दी या अंग्रेज़ी में जवाब दे सकता है, और बातचीत जारी रखता है।</li><li>Dhruv एक AI है। इससे गलतियाँ हो सकती हैं, और यह किसी व्यक्ति का विकल्प नहीं है।</li><li>Dhruv कोई चिकित्सा, कानूनी या वित्तीय सलाह नहीं देता।</li><li>यदि आप खुद को नुकसान पहुँचाने के बारे में लिखते हैं, तो वह संदेश AI को नहीं भेजा जाता। आपको Tele-MANAS हेल्पलाइन, 14416, के साथ एक तय जवाब मिलता है।</li></ul>")),
    (bi("Your privacy in chat", "चैट में आपकी गोपनीयता"), bi(
      "<p>Your message and the recent conversation go to Google's Gemini model, with a short summary of your day and chart. Your name, email, birth date, birth time and coordinates are not sent. You can delete a conversation at any time. See the <a href=\"{L}/privacy.html\">Privacy Policy</a>.</p>",
      "<p>आपका संदेश और हाल की बातचीत, आपके दिन और कुंडली के एक छोटे सार के साथ, Google के Gemini मॉडल को जाती है। आपका नाम, ईमेल, जन्म तिथि, जन्म समय और निर्देशांक नहीं भेजे जाते। आप कभी भी कोई बातचीत हटा सकते हैं। देखें <a href=\"{L}/privacy.html\">गोपनीयता नीति</a>।</p>")),
   ],
-  faq=[(bi("Is the guide a real astrologer?", "क्या गाइड असली ज्योतिषी है?"), bi("No. It is an AI that explains your chart in plain words.", "नहीं। यह एक AI है जो आपकी कुंडली सरल शब्दों में समझाता है।")),
+  faq=[(bi("Is Dhruv a real astrologer?", "क्या Dhruv असली ज्योतिषी है?"), bi("No. Dhruv is an AI that explains your chart in plain words.", "नहीं। Dhruv एक AI है जो आपकी कुंडली सरल शब्दों में समझाता है।")),
        (bi("How many messages can I send?", "मैं कितने संदेश भेज सकता हूँ?"), bi("There is a daily message limit. It is higher with Premium.", "रोज़ के संदेशों की एक सीमा है। प्रीमियम के साथ यह ज़्यादा है।")),
        (bi("Can I ask about someone else?", "क्या मैं किसी और के बारे में पूछ सकता हूँ?"), bi("Yes, if you have saved their birth details as a profile, you can start a chat about that profile.", "हाँ, यदि आपने उनकी जन्म जानकारी को प्रोफ़ाइल के रूप में सहेजा है, तो आप उस प्रोफ़ाइल के बारे में चैट शुरू कर सकते हैं।"))]),
+
+ dict(slug="solar-system", name=bi("3D solar system", "3D सौरमंडल"),
+  title=bi("3D solar system: see the planets around the Sun", "3D सौरमंडल: सूर्य के चारों ओर ग्रहों को देखें"),
+  desc=bi("AstroDaily's 3D solar system shows the planets around the Sun as they are today, free, and for any date with Premium.",
+          "AstroDaily का 3D सौरमंडल सूर्य के चारों ओर ग्रहों को आज की स्थिति में मुफ़्त दिखाता है, और प्रीमियम में किसी भी तारीख़ पर।"),
+  intro=bi("A 3D view of the solar system, with the planets where they are and how they look in the sky.",
+           "सौरमंडल का 3D दृश्य, जिसमें ग्रह जहाँ हैं और आकाश में जैसे दिखते हैं।"),
+  sections=[
+   (bi("What you see", "आपको क्या दिखता है"), bi(
+     "<p>The Solar system screen shows a Sun-centred view of the planets, not to scale, with their names and distances from the Sun suggested by their orbits. Tap a planet to read its sign and house for today and what it signifies. A switch at the top toggles between the Solar view and an Astrology view of the same positions.</p>",
+     "<p>सौरमंडल स्क्रीन सूर्य को केंद्र मानकर ग्रहों का दृश्य दिखाती है, पैमाने पर नहीं, उनके नाम और कक्षाओं से सूर्य से उनकी दूरी का संकेत। किसी ग्रह पर टैप करें और आज के लिए उसकी राशि व भाव तथा उसका अर्थ पढ़ें। ऊपर एक स्विच उन्हीं स्थितियों के Solar दृश्य और Astrology दृश्य के बीच बदलता है।</p>")),
+   (bi("Today and any date", "आज और कोई भी तारीख़"), bi(
+     "<p>Today's positions are free. With Premium you can pick any date, such as your birthday, and move the planets along a timeline from 1950 to 2050.</p>",
+     "<p>आज की स्थिति मुफ़्त है। प्रीमियम के साथ आप कोई भी तारीख़ चुन सकते हैं, जैसे अपना जन्मदिन, और 1950 से 2050 तक की समयरेखा पर ग्रहों को आगे-पीछे कर सकते हैं।</p>")),
+   (bi("Planet textures", "ग्रहों की बनावट"), bi(
+     "<p>Planet textures are from <a href='https://www.solarsystemscope.com/' rel='noopener'>Solar System Scope</a>, used under CC BY 4.0.</p>",
+     "<p>ग्रहों की बनावट <a href='https://www.solarsystemscope.com/' rel='noopener'>Solar System Scope</a> से है, CC BY 4.0 के तहत प्रयुक्त।</p>")),
+  ],
+  faq=[(bi("Is the solar system free?", "क्या सौरमंडल मुफ़्त है?"), bi("Today's view is free. Any date, the timeline and playback are part of Premium.", "आज का दृश्य मुफ़्त है। कोई भी तारीख़, समयरेखा और प्लेबैक प्रीमियम का हिस्सा हैं।")),
+       (bi("Is it drawn to scale?", "क्या यह पैमाने पर बना है?"), bi("No. Planet sizes and distances are shortened so all the planets can be seen on a phone screen.", "नहीं। ग्रहों के आकार और दूरियाँ छोटी की गई हैं ताकि सभी ग्रह फ़ोन की स्क्रीन पर दिख सकें।")),
+       (bi("Can I see where the planets were on my birthday?", "क्या मैं अपने जन्मदिन पर ग्रहों की स्थिति देख सकता हूँ?"), bi("Yes, with Premium you can pick any date from 1950 to 2050.", "हाँ, प्रीमियम के साथ आप 1950 से 2050 तक कोई भी तारीख़ चुन सकते हैं।"))]),
 
  dict(slug="sounds", name=bi("Sleep and focus sounds", "नींद और फ़ोकस ध्वनियाँ"),
   title=bi("Sleep, focus and calm sounds: white, pink and brown noise, rain and ocean", "नींद, फ़ोकस और शांति की ध्वनियाँ: सफ़ेद, गुलाबी और भूरा शोर, बारिश और समुद्र"),
