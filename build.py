@@ -17,14 +17,16 @@ PLAY = {"en": "https://play.google.com/store/apps/details?id=com.consumers.astro
 LASTMOD = "2026-12-25"  # change together with UPDATED when page text changes
 UPDATED = {"en": "25 December 2026", "hi": "25 दिसंबर 2026"}
 
-from design import CSS, ELEMENT_HUES, GLYPHS, PLANET_ORBS, VS, constellation, icon
+from design import CSS, ELEMENT_HUES, GLYPHS, PLANET_ORBS, VS, constellation, icon, wheel_svg
 LAB = {  # small labels used on the reference pages
  "en": dict(home="Home", planets="Planets", signs="Signs", guides="Guides", support="Support", delete="Delete account", privacy="Privacy", terms="Terms",
             planets_h="The nine planets (Navagraha)", planets_p="In Vedic astrology the nine Grahas are the Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu and Ketu. Rahu and Ketu are the Moon's nodes, points in the sky rather than bodies. Each planet has its own themes, its own signs, and its own period (dasha) in your life.",
             signs_h="The twelve signs (Rashi)", signs_p="Vedic astrology uses the sidereal zodiac, which sits about 24 degrees behind the tropical zodiac used in Western horoscopes. Your Rashi is the sign the Moon was in at your birth, so it often differs from your Western Sun sign.",
             guides_h="Guides", guides_p="Plain-language guides to what AstroDaily shows and how it works.",
+            eyebrow="Vedic astrology, made calm", explore="Explore the guides", chips=["English and Hindi", "Free to start", "No ads"],
             signs_title="The twelve signs", signs_sub="Tap a sign to read about its ruler, element and nature.", read_more="Read more",
-            menu="Menu",
+            feats_sub="Everything in one calm app.", planets_strip_p="Each planet has its own themes and its own period in your life.",
+            menu="Menu", premium_cta="Premium unlocks the rest",
             vedic="Vedic name", day="Day", rules="Rules", exalted="Exalted in", debil="Debilitated in", dasha="Dasha (main period)", years="years",
             signifies="Signifies", none="none classically", ruler="Ruled by", element="Element", quality="Quality", symbol="Symbol", sun_in="The Sun enters it",
             moon_here="If the Moon was in this sign when you were born, this is your Rashi.", in_app="In AstroDaily", all_planets="All planets", all_signs="All signs",
@@ -34,8 +36,10 @@ LAB = {  # small labels used on the reference pages
             planets_h="नौ ग्रह (नवग्रह)", planets_p="वैदिक ज्योतिष में नौ ग्रह हैं: सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र, शनि, राहु और केतु। राहु और केतु चंद्र के पात हैं, आकाश के बिंदु, कोई पिंड नहीं। हर ग्रह के अपने विषय, अपनी राशियाँ, और आपके जीवन में अपनी दशा होती है।",
             signs_h="बारह राशियाँ", signs_p="वैदिक ज्योतिष निरयन राशिचक्र का प्रयोग करता है, जो पश्चिमी राशिफलों के सायन राशिचक्र से लगभग 24 अंश पीछे है। आपकी राशि वह है जिसमें जन्म के समय चंद्र था, इसलिए यह अक्सर आपकी पश्चिमी सूर्य राशि से अलग होती है।",
             guides_h="गाइड", guides_p="AstroDaily क्या दिखाता है और कैसे काम करता है, इसकी सरल भाषा में गाइड।",
+            eyebrow="वैदिक ज्योतिष, शांत अंदाज़ में", explore="गाइड देखें", chips=["हिन्दी और अंग्रेज़ी", "मुफ़्त में शुरू करें", "कोई विज्ञापन नहीं"],
             signs_title="बारह राशियाँ", signs_sub="किसी राशि पर टैप करें और उसके स्वामी, तत्व और स्वभाव के बारे में पढ़ें।", read_more="और पढ़ें",
-            menu="मेनू",
+            feats_sub="सब कुछ एक शांत ऐप में।", planets_strip_p="हर ग्रह के अपने विषय हैं और आपके जीवन में अपनी अवधि।",
+            menu="मेनू", premium_cta="बाकी प्रीमियम में खुलता है",
             vedic="वैदिक नाम", day="वार", rules="स्वामी", exalted="उच्च राशि", debil="नीच राशि", dasha="दशा (महादशा)", years="वर्ष",
             signifies="कारकत्व", none="शास्त्रीय रूप से नहीं", ruler="स्वामी", element="तत्व", quality="स्वभाव", symbol="प्रतीक", sun_in="सूर्य इसमें प्रवेश करता है",
             moon_here="यदि आपके जन्म के समय चंद्र इस राशि में था, तो यही आपकी राशि है।", in_app="AstroDaily में", all_planets="सभी ग्रह", all_signs="सभी राशियाँ",
@@ -104,7 +108,7 @@ def head(lang, path, title, desc, noindex=False, jsonld=None, crumbs=None):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)}</title>
 <meta name="description" content="{escape(desc)}">
-<meta name="theme-color" content="#07061a">{robots}
+<meta name="theme-color" content="#0a0420">{robots}
 <link rel="canonical" href="{url(lang, path)}">
 <link rel="alternate" hreflang="en" href="{url('en', path)}">
 <link rel="alternate" hreflang="hi" href="{url('hi', path)}">
@@ -135,7 +139,7 @@ def foot(lang):
             col("AstroDaily", [("privacy.html", lab["privacy"]), ("terms.html", lab["terms"]), ("support.html", lab["support"]), ("delete-account.html", lab["delete"])]))
     return f"""<footer><div class="wrap"><div class="fcols">{cols}</div>
 <div class="mail"><a href="mailto:{EMAIL}">{EMAIL}</a></div>
-<div>© 2026 AstroDaily · {T[lang]['foot_note']}</div></div></footer>{TRACK}</body></html>
+<div>© 2026 AstroDaily · {T[lang]['foot_note']}</div></div></footer><script>(function(){{try{{var q=new URLSearchParams(location.search),o=[];['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(n){{var v=q.get(n);if(v)o.push(n+'='+encodeURIComponent(v))}});if(!o.length)return;var r=encodeURIComponent(o.join('&'));document.querySelectorAll('a[href^="https://play.google.com/store/apps/details"]').forEach(function(a){{a.href+='&referrer='+r}})}}catch(e){{}}}})();</script></body></html>
 """
 
 
@@ -164,43 +168,35 @@ def sign_card(lang, s, i):
             f'<div class="meta">{PNAME[s["ruler"]][lang]} · {ELEMENT[s["el"]][lang]}</div><div class="more">{lab["read_more"]} →</div></a>')
 
 
-TRACK = """<script>(function(){try{var q=new URLSearchParams(location.search),o=[];['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(n){var v=q.get(n);if(v)o.push(n+'='+encodeURIComponent(v))});if(!o.length)return;var r=encodeURIComponent(o.join('&'));document.querySelectorAll('a[href^="https://play.google.com/store/apps/details"]').forEach(function(a){a.href+='&referrer='+r})}catch(e){}})();</script>"""
-
-
-def home_foot(lang):
-    lab = LAB[lang]; l = L(lang)
-    links = [("planets/", lab["planets"]), ("rashis/", lab["signs"]), ("guides/", lab["guides"]),
-             ("support.html", lab["support"]), ("privacy.html", lab["privacy"]), ("terms.html", lab["terms"]),
-             ("delete-account.html", lab["delete"])]
-    nav = "".join(f'<a href="{l}/{h}">{n}</a>' for h, n in links)
-    return f"""<footer class="home-foot"><nav>{nav}</nav>
-<div>© 2026 AstroDaily · {T[lang]['foot_note']}</div></footer>{TRACK}</body></html>
-"""
-
-
 def home(lang):
-    t = T[lang]; l = L(lang)
-    shots = [
-        ("/assets/solar-system.jpg", 480, 960, "", {"en": "3D solar system screen of the AstroDaily app", "hi": "AstroDaily ऐप की 3D सौरमंडल स्क्रीन"}[lang]),
-        ("/assets/dhruv.jpg", 480, 661, " tall", {"en": "Chat with Dhruv, the AI astrologer in AstroDaily", "hi": "AstroDaily में Dhruv, AI ज्योतिषी से चैट"}[lang]),
-        ("/assets/today.jpg", 480, 960, "", {"en": "Today screen of the AstroDaily app", "hi": "AstroDaily ऐप की आज की स्क्रीन"}[lang]),
-    ]
-    feats = "".join(
-        f'<div class="feat"><div><h3>{escape(a)}</h3><p>{escape(b)}</p></div>'
-        f'<img class="{cls.strip()}" src="{src}" alt="{alt}" width="{w}" height="{h}" loading="lazy"></div>'
-        for (a, b), (src, w, h, cls, alt) in zip(t["feats"], shots))
+    t = T[lang]; lab = LAB[lang]; l = L(lang)
+    alt = {"en": ("Today screen of the AstroDaily app", "Sound scenes of the AstroDaily app"), "hi": ("AstroDaily ऐप की आज की स्क्रीन", "AstroDaily ऐप की ध्वनि स्क्रीन")}[lang]
+    icons = ["today", "planet", "chart", "calendar", "chat", "sound"]
+    feats = "".join(f'<div class="fcard"><div class="ibox">{icon(icons[i], 26)}</div><h3>{escape(a)}</h3><p>{escape(b)}</p></div>' for i, (a, b) in enumerate(t["feats"]))
+    signs = "".join(sign_card(lang, s, i) for i, s in enumerate(SIGNS))
+    orbs = "".join(f'<a class="po" href="{l}/planets/{p["key"]}.html"><span class="o{" ring" if p["key"] == "saturn" else ""}" style="background:{PLANET_ORBS[p["key"]]}"></span>{p[lang]}</a>' for p in PLANETS)
+    tiles = "".join(f'<a class="tile" href="{l}/{g["slug"]}.html"><b>{g["name"][lang]}</b><span>{escape(g["desc"][lang][:92])}…</span></a>' for g in GUIDES)
+    chips = "".join(f'<span class="chip">{c}</span>' for c in lab["chips"])
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "AstroDaily", "url": SITE + "/", "inLanguage": lang},
           {"@context": "https://schema.org", "@type": "Organization", "name": "AstroDaily", "url": SITE + "/", "email": EMAIL, "logo": SITE + "/assets/share.jpg"},
           {"@context": "https://schema.org", "@type": "MobileApplication", "name": "AstroDaily", "operatingSystem": "ANDROID", "applicationCategory": "LifestyleApplication",
            "inLanguage": ["en", "hi"], "url": SITE + "/", "downloadUrl": PLAY["en"], "image": SITE + "/assets/share.jpg",
            "description": t["home_desc"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}]
     return head(lang, "", t["home_title"], t["home_desc"], jsonld=ld) + f"""
-<div class="wrap hero"><div><h1>{t['h1']}</h1><p class="lead">{t['lead']}</p>
-<a class="btn primary" href="{PLAY[lang]}" rel="noopener">{t['play']}</a></div>
-<div class="hero-art"><img class="shot" src="{shots[0][0]}" alt="{shots[0][4]}" width="480" height="960"></div></div>
-<section class="wrap features"><h2>{t['feat_h']}</h2><div class="feat-list">{feats}</div></section>
-<p class="home-line">{escape(t['line'])}</p>
-""" + home_foot(lang)
+<div class="wrap hero"><div><p class="eyebrow">{lab['eyebrow']}</p><h1>{t['h1']}</h1><p class="lead">{t['lead']}</p>
+<div class="cta-row"><a class="btn primary" href="{PLAY[lang]}" rel="noopener"><span>{t['soon']}<small>{t['soon2']}</small></span></a><a class="btn ghost" href="{l}/guides/">{lab['explore']}</a></div>
+<div class="chips">{chips}</div></div>
+<div class="art" aria-hidden="false"><div class="wheelbox">{wheel_svg()}</div>{constellation(0, 'c1')}{constellation(2, 'c2')}{constellation(1, 'c3')}
+<span class="orb b1"></span><span class="orb b2"></span><span class="orb b3"></span>
+<div class="phone p1"><img src="/assets/today.jpg" alt="{alt[0]}" width="450" height="900"></div>
+<div class="phone p2"><img src="/assets/sounds2.jpg" alt="{alt[1]}" width="450" height="900"></div>
+<span class="cloud k1"></span><span class="cloud k2"></span><span class="cloud k3"></span></div></div>
+<section class="band" id="signs"><div class="wrap"><div class="sec-head"><h2>{lab['signs_title']}</h2><p>{lab['signs_sub']}</p></div><div class="signs">{signs}</div></div></section>
+<section><div class="wrap"><div class="sec-head"><h2>{t['feat_h']}</h2><p>{lab['feats_sub']}</p></div><div class="feats">{feats}</div></div></section>
+<section><div class="wrap"><div class="sec-head"><h2>{lab['planets_h']}</h2><p>{lab['planets_strip_p']}</p></div><div class="orbs">{orbs}</div></div></section>
+<section><div class="wrap"><div class="sec-head"><h2>{lab['guides_h']}</h2><p>{lab['guides_p']}</p></div><div class="tiles">{tiles}</div></div></section>
+<section><div class="wrap"><div class="panel"><h2>{t['prem_h']}</h2><p>{t['prem_p']}</p><a class="btn primary" style="margin-top:10px" href="{PLAY[lang]}" rel="noopener"><span>{t['soon']}<small>{t['soon2']}</small></span></a></div><p class="note">{t['note']}</p></div></section>
+""" + foot(lang)
 
 
 def doc(lang, slug):
