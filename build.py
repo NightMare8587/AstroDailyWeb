@@ -15,12 +15,13 @@ SITE = "https://astrodaily.co.in"
 EMAIL = "support@astrodaily.co.in"
 PLAY = {"en": "https://play.google.com/store/apps/details?id=com.consumers.astrodaily&hl=en_IN", "hi": "https://play.google.com/store/apps/details?id=com.consumers.astrodaily&hl=hi"}
 LASTMOD = "2026-12-31"  # change together with UPDATED when page text changes
-UPDATED = {"en": "25 December 2026", "hi": "25 दिसंबर 2026"}
+UPDATED = {"en": "31 December 2026", "hi": "31 दिसंबर 2026"}
 
 from design import CSS, ELEMENT_HUES, GLYPHS, PLANET_ORBS, VS, icon
+from business import BUSINESS
 from home import home_body, home_faq
 LAB = {  # small labels used on the reference pages
- "en": dict(home="Home", planets="Planets", signs="Signs", guides="Guides", support="Support", delete="Delete account", privacy="Privacy", terms="Terms",
+ "en": dict(home="Home", planets="Planets", signs="Signs", guides="Guides", support="Support", about="About us", pricing="Pricing", refunds="Refunds", contact="Contact us", delete="Delete account", privacy="Privacy", terms="Terms",
             planets_h="The nine planets (Navagraha)", planets_p="In Vedic astrology the nine Grahas are the Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu and Ketu. Rahu and Ketu are the Moon's nodes, points in the sky rather than bodies. Each planet has its own themes, its own signs, and its own period (dasha) in your life.",
             signs_h="The twelve signs (Rashi)", signs_p="Vedic astrology uses the sidereal zodiac, which sits about 24 degrees behind the tropical zodiac used in Western horoscopes. Your Rashi is the sign the Moon was in at your birth, so it often differs from your Western Sun sign.",
             guides_h="Guides", guides_p="Plain-language guides to what AstroDaily shows and how it works.",
@@ -30,7 +31,7 @@ LAB = {  # small labels used on the reference pages
             moon_here="If the Moon was in this sign when you were born, this is your Rashi.", in_app="In AstroDaily", all_planets="All planets", all_signs="All signs",
             nak_name="Nakshatra", nak_lord="Ruled by", house="House", means="What it stands for", tithi="Tithi", koota="Part", pts="Points", looks="What it looks at",
             related="Related", faq="Questions", prev="Previous", next="Next", cta="See your own chart in AstroDaily"),
- "hi": dict(home="होम", planets="ग्रह", signs="राशियाँ", guides="गाइड", support="सहायता", delete="खाता हटाएँ", privacy="गोपनीयता", terms="शर्तें",
+ "hi": dict(home="होम", planets="ग्रह", signs="राशियाँ", guides="गाइड", support="सहायता", about="हमारे बारे में", pricing="कीमत", refunds="रिफ़ंड", contact="संपर्क करें", delete="खाता हटाएँ", privacy="गोपनीयता", terms="शर्तें",
             planets_h="नौ ग्रह (नवग्रह)", planets_p="वैदिक ज्योतिष में नौ ग्रह हैं: सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र, शनि, राहु और केतु। राहु और केतु चंद्र के पात हैं, आकाश के बिंदु, कोई पिंड नहीं। हर ग्रह के अपने विषय, अपनी राशियाँ, और आपके जीवन में अपनी दशा होती है।",
             signs_h="बारह राशियाँ", signs_p="वैदिक ज्योतिष निरयन राशिचक्र का प्रयोग करता है, जो पश्चिमी राशिफलों के सायन राशिचक्र से लगभग 24 अंश पीछे है। आपकी राशि वह है जिसमें जन्म के समय चंद्र था, इसलिए यह अक्सर आपकी पश्चिमी सूर्य राशि से अलग होती है।",
             guides_h="गाइड", guides_p="AstroDaily क्या दिखाता है और कैसे काम करता है, इसकी सरल भाषा में गाइड।",
@@ -109,7 +110,7 @@ def foot(lang):
     cols = (col(lab["planets"], [(f"planets/{p['key']}.html", p[lang]) for p in PLANETS]) +
             col(lab["signs"], [(f"rashis/{s['key']}.html", s[lang]) for s in SIGNS]) +
             col(lab["guides"], [(f"{g['slug']}.html", g["name"][lang]) for g in GUIDES]) +
-            col("AstroDaily", [("privacy.html", lab["privacy"]), ("terms.html", lab["terms"]), ("support.html", lab["support"]), ("delete-account.html", lab["delete"])]))
+            col("AstroDaily", [("about.html", lab["about"]), ("pricing.html", lab["pricing"]), ("refunds.html", lab["refunds"]), ("contact.html", lab["contact"]), ("privacy.html", lab["privacy"]), ("terms.html", lab["terms"]), ("support.html", lab["support"]), ("delete-account.html", lab["delete"])]))
     return f"""<footer><div class="wrap"><div class="fcols">{cols}</div>
 <div class="mail"><a href="mailto:{EMAIL}">{EMAIL}</a></div>
 <div>© 2026 AstroDaily · {T[lang]['foot_note']}</div></div></footer><script>(function(){{try{{var q=new URLSearchParams(location.search),o=[];['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(n){{var v=q.get(n);if(v)o.push(n+'='+encodeURIComponent(v))}});if(!o.length)return;var r=encodeURIComponent(o.join('&'));document.querySelectorAll('a[href^="https://play.google.com/store/apps/details"]').forEach(function(a){{a.href+='&referrer='+r}})}}catch(e){{}}}})();</script></body></html>
@@ -153,15 +154,16 @@ def home(lang):
     return head(lang, "", t["home_title"], t["home_desc"], jsonld=ld) + home_body(lang, PLAY[lang]) + foot(lang)
 
 
+DOC_SLUGS = ("about", "pricing", "refunds", "contact", "privacy", "terms", "delete-account", "support")
+
+
 def doc(lang, slug):
-    title, body = DOCS[lang][slug]
-    label = {"en": ("Last updated", "This is a plain-language draft. It describes what the app does today and may change before launch."),
-             "hi": ("अंतिम अपडेट", "यह सरल भाषा का मसौदा है। यह बताता है कि ऐप आज क्या करता है, और लॉन्च से पहले बदल सकता है।")}[lang]
-    show_draft = slug in ("privacy", "terms")
-    l = L(lang)
-    body = body.replace('href="privacy.html"', f'href="{l}/privacy.html"').replace('href="delete-account.html"', f'href="{l}/delete-account.html"').replace("{email}", EMAIL)
-    inner = f'<h1>{escape(title)}</h1><p class="meta">{label[0]} {UPDATED[lang]}</p>{f"<p class=draft>{label[1]}</p>" if show_draft else ""}{body}'
-    return page(lang, f"{slug}.html", f"{title} · AstroDaily", title, inner)
+    title, body = {**DOCS[lang], **BUSINESS[lang]}[slug]
+    label = {"en": "Last updated", "hi": "अंतिम अपडेट"}[lang]
+    for other in DOC_SLUGS:
+        body = body.replace(f'href="{other}.html"', f'href="{L(lang)}/{other}.html"')
+    body = body.replace("{email}", EMAIL).replace("{play}", PLAY[lang])
+    return page(lang, f"{slug}.html", f"{title} · AstroDaily", title, f'<h1>{escape(title)}</h1><p class="meta">{label} {UPDATED[lang]}</p>{body}')
 
 
 def planet_page(lang, p):
@@ -295,7 +297,7 @@ def main():
         urls.append(url(lang, path))
     for lang in ("en", "hi"):
         emit(lang, "", home(lang))
-        for slug in ("privacy", "terms", "delete-account", "support"):
+        for slug in DOC_SLUGS:
             emit(lang, f"{slug}.html", doc(lang, slug))
         emit(lang, "planets/", planets_index(lang))
         for p in PLANETS:

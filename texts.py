@@ -27,7 +27,7 @@ DOCS = {
 <li>On Android, you can ask Dhruv from a notification, and the question and reply are saved in your chat.</li>
 <li><b>Feedback:</b> thumbs up or down on a day's card, and whether it felt accurate.</li>
 <li><b>Reminders:</b> once you allow notifications on your phone, the daily reminder, planet alerts and a few extra tips (birthday, Moon days, a Sunday week preview, a bedtime sound reminder and an evening look at tomorrow, at most one a day) are on by default, and a weekday worship reminder is there if you turn it on, and you can switch them off in the Me tab. The latest messages we sent you are kept for up to 30 days so the bell in the app can show one you missed. We keep your reminder time and your phone's notification token.</li>
-<li><b>Subscription:</b> your plan, when it ends, whether it renews, and the store's purchase token. Google Play takes the payment; we never see or hold your card details.</li>
+<li><b>Subscription:</b> your plan, when it ends, whether it renews, and the store's purchase or subscription id. Razorpay or Google Play takes the payment; we never see or hold your card or bank details.</li>
 <li><b>Offers:</b> We keep when you last opened the Premium page and use that and your Dhruv usage to decide when to send occasional Premium offers. You can turn them off with the Offers switch in Me.</li>
 <li><b>Consent:</b> which version of these terms you agreed to, and when.</li>
 <li><b>Usage and crashes:</b> which screens and features you use (for example opening a tab or playing a sound), your language, whether you have Premium, and crash reports with your phone model and Android version. This never includes your name, birth details or chat messages, and it is collected only after you sign in and agree to these terms. It also records whether the app was installed or opened after one of our ads, together with your phone's advertising ID, which goes to Meta (see below) so we can tell whether our ads work.</li>
@@ -41,6 +41,7 @@ DOCS = {
 <ul>
 <li><b>Nobody else sees your birth details.</b> We do not sell your data and we show no ads inside the app.</li>
 <li><b>Google</b> handles sign-in and payments (Google Play). It also runs the AI model (Gemini) that writes Dhruv's answers. Your chat message and the recent conversation go to Gemini, together with a short summary of your day and chart (Moon sign, birth star, ascendant, current period, today's score and times, and your city), and, when you ask about compatibility or name a saved person, the names you gave your saved people with their Moon signs, birth stars and compatibility scores. If you attach a photo, the photo is sent to Gemini with that message to answer it; we do not store the photo. We do <b>not</b> send your name, email, birth date, birth time or coordinates.</li>
+<li><b>Razorpay</b>, if you pay through it, receives your email address and the payment details you enter in its checkout.</li>
 <li><b>Google (Firebase)</b> delivers push notifications once you allow them on your phone.</li>
 <li><b>Google (Firebase Analytics and Crashlytics)</b> receives that usage and crash information.</li>
 <li><b>Meta (Facebook SDK)</b> receives whether the app was installed or opened and your phone's advertising ID, so we can measure our own ads on Facebook and Instagram. It is switched on only after you sign in and agree, and off when you sign out.</li>
@@ -89,9 +90,10 @@ DOCS = {
 
 <h2>Premium</h2>
 <ul>
-<li>Premium is a subscription sold through Google Play, monthly or yearly. The price you see in Google Play is the price you pay.</li>
-<li>It renews until you cancel it in Google Play. Cancelling stops the next renewal and keeps your access until the end of the period you paid for.</li>
-<li>Refunds follow Google Play's rules.</li>
+<li>Premium is a subscription, monthly or yearly, paid in the app through Razorpay auto-pay (UPI or card) or through Google Play. The price shown before you pay is the price you pay. See <a href="pricing.html">Pricing</a>.</li>
+<li>A trial may start with a small first payment, shown before you pay. The plan price is then charged when the trial ends unless you cancel before that.</li>
+<li>It renews until you cancel it: from the Premium page in the app or in your UPI or bank app for Razorpay auto-pay, or in Google Play. Razorpay auto-pay also ends by itself after the number of payments you approved. Cancelling stops the next renewal and keeps your access until the end of the period you paid for.</li>
+<li>Refunds are explained in <a href="refunds.html">Cancellation and refunds</a>.</li>
 </ul>
 
 <h2>Your content</h2>
@@ -122,7 +124,7 @@ DOCS = {
 <p>If you cannot open the app, write to <a href="mailto:{email}">{email}</a> from the email address you signed in with, with the subject "Delete my account". We will delete the account and reply to confirm.</p>
 
 <h2>What is not deleted by us</h2>
-<p>Google Play keeps its own purchase records for any subscription you bought. To stop a subscription, cancel it in Google Play. Deleting your AstroDaily account does not cancel it by itself.</p>
+<p>Google Play and Razorpay keep their own records of payments you made. Deleting your AstroDaily account also stops Razorpay auto-pay. It does not cancel a Google Play subscription: cancel that in Google Play.</p>
 
 <h2>Questions</h2>
 <p>See the <a href="privacy.html">Privacy Policy</a>, or write to <a href="mailto:{email}">{email}</a>.</p>
@@ -134,7 +136,7 @@ DOCS = {
 <h2>Common questions</h2>
 <ul>
 <li><b>I want to delete my account.</b> See <a href="delete-account.html">how to delete your account</a>.</li>
-<li><b>How do I cancel Premium?</b> Open Google Play, go to Payments and subscriptions, then Subscriptions, choose AstroDaily and tap Cancel. You keep Premium until the period you paid for ends.</li>
+<li><b>How do I cancel Premium?</b> In the app, open the Me tab, then Premium, and tap Cancel auto-pay. If you bought it through Google Play, cancel it there under Subscriptions. You keep Premium until the period you paid for ends. See <a href="refunds.html">cancellation and refunds</a>.</li>
 <li><b>The horoscope or a time looks wrong.</b> The rules are still being checked by a Jyotish reviewer. Tell us the date and what looked wrong.</li>
 <li><b>Is Dhruv a real astrologer?</b> No, Dhruv is an AI and can make mistakes.</li>
 </ul>
@@ -152,7 +154,7 @@ DOCS = {
 <li>Android पर, आप नोटिफ़िकेशन से Dhruv से पूछ सकते हैं, और सवाल व जवाब आपकी चैट में सहेजे जाते हैं।</li>
 <li><b>प्रतिक्रिया:</b> किसी दिन के कार्ड पर पसंद या नापसंद, और वह सटीक लगा या नहीं।</li>
 <li><b>रिमाइंडर:</b> जब आप अपने फ़ोन पर नोटिफ़िकेशन की अनुमति देते हैं, तो दैनिक रिमाइंडर और ग्रह अलर्ट डिफ़ॉल्ट रूप से चालू रहते हैं, और आप उन्हें Me टैब में बंद कर सकते हैं। हम आपका रिमाइंडर समय और आपके फ़ोन का नोटिफ़िकेशन टोकन रखते हैं।</li>
-<li><b>सदस्यता:</b> आपकी योजना, वह कब समाप्त होती है, क्या वह नवीनीकृत होती है, और स्टोर का खरीद टोकन। भुगतान Google Play लेता है; हम आपके कार्ड का विवरण न देखते हैं, न रखते हैं।</li>
+<li><b>सदस्यता:</b> आपकी योजना, वह कब समाप्त होती है, क्या वह नवीनीकृत होती है, और स्टोर की खरीद या सदस्यता आईडी। भुगतान Razorpay या Google Play लेता है; हम आपके कार्ड या बैंक का विवरण न देखते हैं, न रखते हैं।</li>
 <li><b>ऑफ़र:</b> हम रखते हैं कि आपने प्रीमियम पेज आख़िरी बार कब खोला, और उसी तथा अपने Dhruv उपयोग के आधार पर तय करते हैं कि कभी-कभार प्रीमियम ऑफ़र कब भेजने हैं। आप उन्हें Me में ऑफ़र स्विच से बंद कर सकते हैं।</li>
 <li><b>सहमति:</b> आपने इन शर्तों के किस संस्करण पर सहमति दी, और कब।</li>
 <li><b>उपयोग और क्रैश:</b> आप कौन-सी स्क्रीन और सुविधाएँ इस्तेमाल करते हैं (जैसे कोई टैब खोलना या ध्वनि बजाना), आपकी भाषा, क्या आपके पास प्रीमियम है, और आपके फ़ोन के मॉडल व Android संस्करण के साथ क्रैश रिपोर्ट। इसमें आपका नाम, जन्म जानकारी या चैट संदेश कभी शामिल नहीं होते, और यह केवल साइन-इन करने और इन शर्तों पर सहमति देने के बाद इकट्ठा होता है। इसमें यह भी दर्ज होता है कि हमारा कोई विज्ञापन देखने के बाद ऐप इंस्टॉल या खोला गया या नहीं, और आपके फ़ोन की विज्ञापन आईडी, जो Meta को जाती है (नीचे देखें), ताकि हम जान सकें कि हमारे विज्ञापन काम करते हैं या नहीं।</li>
@@ -166,6 +168,7 @@ DOCS = {
 <ul>
 <li><b>आपकी जन्म जानकारी कोई और नहीं देखता।</b> हम आपका डेटा बेचते नहीं और ऐप के अंदर कोई विज्ञापन नहीं दिखाते।</li>
 <li><b>Google</b> साइन-इन और भुगतान (Google Play) संभालता है। वही AI मॉडल (Gemini) भी चलाता है जो Dhruv के जवाब लिखता है। आपका चैट संदेश और हाल की बातचीत, आपके दिन और कुंडली के एक छोटे सार (चंद्र राशि, जन्म नक्षत्र, लग्न, वर्तमान दशा, आज का स्कोर और समय, और आपका शहर) के साथ Gemini को जाते हैं, और जब आप अनुकूलता पूछते हैं या किसी सहेजे व्यक्ति का नाम लेते हैं, तो आपके सहेजे लोगों के नाम उनकी चंद्र राशि, जन्म नक्षत्र और अनुकूलता स्कोर के साथ। यदि आप कोई फ़ोटो जोड़ते हैं, तो वह फ़ोटो उस संदेश के साथ जवाब देने के लिए Gemini को भेजी जाती है; हम फ़ोटो नहीं रखते। हम आपका नाम, ईमेल, जन्म तिथि, जन्म समय या निर्देशांक <b>नहीं</b> भेजते।</li>
+<li><b>Razorpay</b> से भुगतान करने पर उसे आपका ईमेल पता और उसके भुगतान पेज पर डाली गई जानकारी मिलती है।</li>
 <li><b>Google (Firebase)</b> आपके फ़ोन पर अनुमति देने के बाद पुश नोटिफ़िकेशन पहुँचाता है।</li>
 <li><b>Google (Firebase Analytics और Crashlytics)</b> को यह उपयोग और क्रैश जानकारी मिलती है।</li>
 <li><b>Meta (Facebook SDK)</b> को यह जानकारी मिलती है कि ऐप इंस्टॉल या खोला गया या नहीं, और आपके फ़ोन की विज्ञापन आईडी, ताकि हम Facebook और Instagram पर अपने विज्ञापनों को माप सकें। यह साइन-इन और सहमति के बाद ही चालू होता है, और साइन-आउट पर बंद हो जाता है।</li>
@@ -214,9 +217,10 @@ DOCS = {
 
 <h2>प्रीमियम</h2>
 <ul>
-<li>प्रीमियम Google Play से बिकने वाली सदस्यता है, मासिक या वार्षिक। Google Play में जो कीमत आप देखते हैं, वही आप चुकाते हैं।</li>
-<li>यह तब तक नवीनीकृत होती रहती है जब तक आप Google Play में इसे रद्द नहीं करते। रद्द करने से अगला नवीनीकरण रुक जाता है और आपकी चुकाई अवधि के अंत तक पहुँच बनी रहती है।</li>
-<li>रिफ़ंड Google Play के नियमों के अनुसार होते हैं।</li>
+<li>प्रीमियम मासिक या वार्षिक सदस्यता है। भुगतान ऐप में Razorpay ऑटो-पे (UPI या कार्ड) या Google Play से होता है। भुगतान से पहले जो कीमत दिखती है, वही आप चुकाते हैं। <a href="pricing.html">कीमत</a> देखें।</li>
+<li>ट्रायल एक छोटे पहले भुगतान से शुरू हो सकता है, जो भुगतान से पहले दिखाया जाता है। ट्रायल ख़त्म होने पर प्लान की कीमत ली जाती है, अगर आपने उससे पहले रद्द न किया हो।</li>
+<li>यह तब तक जारी रहती है जब तक आप इसे रद्द न करें: Razorpay ऑटो-पे को ऐप के प्रीमियम पेज से या अपने UPI या बैंक ऐप से, और Google Play की सदस्यता को Google Play में। Razorpay ऑटो-पे आपके मंज़ूर किए भुगतानों की संख्या पूरी होने पर भी अपने आप ख़त्म हो जाता है। रद्द करने से अगला भुगतान रुक जाता है और चुकाई अवधि के अंत तक पहुँच बनी रहती है।</li>
+<li>रिफ़ंड की जानकारी <a href="refunds.html">रद्द करना और रिफ़ंड</a> पेज पर है।</li>
 </ul>
 
 <h2>आपकी सामग्री</h2>
@@ -247,7 +251,7 @@ DOCS = {
 <p>यदि आप ऐप नहीं खोल सकते, तो जिस ईमेल से आपने साइन-इन किया था उससे <a href="mailto:{email}">{email}</a> पर "Delete my account" विषय के साथ लिखें। हम खाता हटाकर पुष्टि का जवाब देंगे।</p>
 
 <h2>जो हमारी ओर से नहीं हटता</h2>
-<p>आपकी खरीदी किसी भी सदस्यता का रिकॉर्ड Google Play अपने पास रखता है। सदस्यता रोकने के लिए उसे Google Play में रद्द करें। AstroDaily खाता हटाने से वह अपने आप रद्द नहीं होती।</p>
+<p>आपके किए भुगतानों का रिकॉर्ड Google Play और Razorpay अपने पास रखते हैं। AstroDaily खाता हटाने से Razorpay ऑटो-पे भी रुक जाता है। Google Play की सदस्यता इससे रद्द नहीं होती: उसे Google Play में रद्द करें।</p>
 
 <h2>सवाल</h2>
 <p><a href="privacy.html">गोपनीयता नीति</a> देखें, या <a href="mailto:{email}">{email}</a> पर लिखें।</p>
@@ -259,7 +263,7 @@ DOCS = {
 <h2>आम सवाल</h2>
 <ul>
 <li><b>मैं अपना खाता हटाना चाहता हूँ।</b> देखें <a href="delete-account.html">खाता कैसे हटाएँ</a>।</li>
-<li><b>प्रीमियम कैसे रद्द करूँ?</b> Google Play खोलें, भुगतान और सदस्यताएँ में जाकर सदस्यताएँ चुनें, AstroDaily चुनें और रद्द करें पर टैप करें। आपने जितनी अवधि चुकाई है उसके अंत तक प्रीमियम बना रहता है।</li>
+<li><b>प्रीमियम कैसे रद्द करूँ?</b> ऐप में मैं (Me) टैब खोलें, प्रीमियम पर जाएँ और ऑटो-पे रद्द करें पर टैप करें। Google Play से ख़रीदा है, तो वहाँ सदस्यताओं में रद्द करें। चुकाई अवधि के अंत तक प्रीमियम बना रहता है। <a href="refunds.html">रद्द करना और रिफ़ंड</a> देखें।</li>
 <li><b>राशिफल या कोई समय गलत लग रहा है।</b> नियमों की जाँच अभी एक ज्योतिष समीक्षक कर रहे हैं। हमें तारीख और जो गलत लगा वह बताएँ।</li>
 <li><b>क्या Dhruv असली ज्योतिषी है?</b> नहीं, Dhruv एक AI है और उससे गलतियाँ हो सकती हैं।</li>
 </ul>
