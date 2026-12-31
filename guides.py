@@ -129,12 +129,12 @@ GUIDES = [
        (bi("Why do festival dates differ between calendars?", "अलग-अलग कैलेंडरों में त्योहारों की तिथि अलग क्यों होती है?"), bi("Regions count months differently and apply different rules when a tithi spans two days. AstroDaily follows one clear method and notes where traditions differ.", "क्षेत्र मासों को अलग ढंग से गिनते हैं और जब कोई तिथि दो दिनों में फैली हो तो अलग नियम लगाते हैं। AstroDaily एक स्पष्ट पद्धति अपनाता है और जहाँ परंपराएँ अलग हैं वहाँ बताता है।")),
        (bi("Is the panchang the same everywhere?", "क्या पंचांग हर जगह एक जैसा है?"), bi("Tithi and nakshatra change at the same moment everywhere, but sunrise and local time differ by city, which moves the day a tithi is counted on.", "तिथि और नक्षत्र हर जगह एक ही क्षण पर बदलते हैं, पर सूर्योदय और स्थानीय समय शहर के अनुसार अलग होते हैं, जिससे तिथि किस दिन गिनी जाएगी वह बदल सकता है।"))]),
 
- dict(slug="ask-ai-astrologer", name=bi("Ask the AI guide", "AI गाइड से पूछें"),
-  title=bi("Ask the AI astrology guide about your chart and your day", "अपनी कुंडली और दिन के बारे में AI ज्योतिष गाइड से पूछें"),
-  desc=bi("Chat with AstroDaily's AI guide in English or Hindi. It answers from your chart and today's planetary facts, and it is an AI, not an astrologer.",
-          "AstroDaily के AI गाइड से हिन्दी या अंग्रेज़ी में चैट करें। यह आपकी कुंडली और आज के ग्रह-तथ्यों से जवाब देता है, और यह एक AI है, ज्योतिषी नहीं।"),
-  intro=bi("The Ask tab is a chat where you can put a question about your chart or your day and get a calm, plain answer.",
-           "Ask टैब एक चैट है जिसमें आप अपनी कुंडली या दिन के बारे में सवाल पूछ सकते हैं और शांत, सरल जवाब पा सकते हैं।"),
+ dict(slug="ask-ai-astrologer", name=bi("Ask Dhruv, the AI astrologer", "AI ज्योतिषी ध्रुव से पूछें"),
+  title=bi("Ask Dhruv, the AI astrologer, about your chart and your day", "अपनी कुंडली और दिन के बारे में AI ज्योतिषी ध्रुव से पूछें"),
+  desc=bi("Chat with Dhruv, AstroDaily's AI astrologer, in English or Hindi. Dhruv answers from your chart and today's planetary facts, and is an AI, not a person.",
+          "AstroDaily के AI ज्योतिषी ध्रुव से हिन्दी या अंग्रेज़ी में चैट करें। ध्रुव आपकी कुंडली और आज के ग्रह-तथ्यों से जवाब देता है, और यह एक AI है, कोई व्यक्ति नहीं।"),
+  intro=bi("Dhruv is the chat in AstroDaily. Ask a question about your chart or your day and get a calm, plain answer.",
+           "ध्रुव AstroDaily की चैट है। अपनी कुंडली या दिन के बारे में सवाल पूछें और शांत, सरल जवाब पाएँ।"),
   sections=[
    (bi("How it answers", "यह कैसे जवाब देता है"), bi(
      "<p>The app first works out the facts about your chart and the day: your Moon sign, birth star, Lagna, running period, today's score and times. The AI then writes an answer from those facts. It is told to be gentle, to avoid frightening words, and never to predict a death, illness, or a fixed outcome.</p>",
@@ -146,7 +146,7 @@ GUIDES = [
      "<p>Your message and the recent conversation go to Google's Gemini model, with a short summary of your day and chart. Your name, email, birth date, birth time and coordinates are not sent. You can delete a conversation at any time. See the <a href=\"{L}/privacy.html\">Privacy Policy</a>.</p>",
      "<p>आपका संदेश और हाल की बातचीत, आपके दिन और कुंडली के एक छोटे सार के साथ, Google के Gemini मॉडल को जाती है। आपका नाम, ईमेल, जन्म तिथि, जन्म समय और निर्देशांक नहीं भेजे जाते। आप कभी भी कोई बातचीत हटा सकते हैं। देखें <a href=\"{L}/privacy.html\">गोपनीयता नीति</a>।</p>")),
   ],
-  faq=[(bi("Is the guide a real astrologer?", "क्या गाइड असली ज्योतिषी है?"), bi("No. It is an AI that explains your chart in plain words.", "नहीं। यह एक AI है जो आपकी कुंडली सरल शब्दों में समझाता है।")),
+  faq=[(bi("Is Dhruv a real person?", "क्या ध्रुव असली व्यक्ति है?"), bi("No. Dhruv is an AI that explains your chart in plain words.", "नहीं। यह एक AI है जो आपकी कुंडली सरल शब्दों में समझाता है।")),
        (bi("How many messages can I send?", "मैं कितने संदेश भेज सकता हूँ?"), bi("There is a daily message limit. It is higher with Premium.", "रोज़ के संदेशों की एक सीमा है। प्रीमियम के साथ यह ज़्यादा है।")),
        (bi("Can I ask about someone else?", "क्या मैं किसी और के बारे में पूछ सकता हूँ?"), bi("Yes, if you have saved their birth details as a profile, you can start a chat about that profile.", "हाँ, यदि आपने उनकी जन्म जानकारी को प्रोफ़ाइल के रूप में सहेजा है, तो आप उस प्रोफ़ाइल के बारे में चैट शुरू कर सकते हैं।"))]),
 
