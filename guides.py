@@ -18,9 +18,9 @@ GUIDES = [
    (bi("Moon sign or full chart", "चंद्र राशि या पूरी कुंडली"), bi(
      "<p>If you only give a Moon sign, the day is worked out from the Moon and that sign. If you add your birth date, time and place, the app builds your full chart and the day becomes personal: your Lagna, your houses and your running period (dasha) all come into it.</p>",
      "<p>यदि आप केवल चंद्र राशि बताते हैं, तो दिन चंद्र और उसी राशि से निकाला जाता है। यदि आप जन्म तिथि, समय और स्थान जोड़ते हैं, तो ऐप आपकी पूरी कुंडली बनाता है और दिन व्यक्तिगत हो जाता है: आपका लग्न, आपके भाव और आपकी चल रही दशा सब इसमें आते हैं।</p>")),
-   (bi("Free answer and Premium", "मुफ़्त जवाब और प्रीमियम"), bi(
-     "<p>AstroDaily is free to download, and a new account gets one free answer from Dhruv. After that you need Premium, which opens the whole written horoscope, every planet card, the better and easier times and the calendar. See <a href=\"{L}/pricing.html\">Pricing</a>.</p>",
-     "<p>AstroDaily डाउनलोड करना मुफ़्त है, और नए खाते को ध्रुव से एक जवाब मुफ़्त मिलता है। उसके बाद प्रीमियम लेना होता है, जिससे पूरा लिखा राशिफल, हर ग्रह कार्ड, बेहतर और आसान समय और कैलेंडर खुलते हैं। <a href=\"{L}/pricing.html\">कीमत</a> देखें।</p>")),
+   (bi("Free and Premium", "मुफ़्त और प्रीमियम"), bi(
+     "<p>AstroDaily is free to download and use, and a free account sees the day's score and the start of the written horoscope. Premium opens the whole written horoscope, every planet card, the better and easier times and your calendar scores for later days. See <a href=\"{L}/pricing.html\">Pricing</a>.</p>",
+     "<p>AstroDaily डाउनलोड और इस्तेमाल करना मुफ़्त है, और मुफ़्त खाते में दिन का स्कोर और लिखे राशिफल की शुरुआत दिखती है। प्रीमियम से पूरा लिखा राशिफल, हर ग्रह कार्ड, बेहतर और आसान समय और कैलेंडर में आगे के दिनों के स्कोर खुलते हैं। <a href=\"{L}/pricing.html\">कीमत</a> देखें।</p>")),
   ],
   faq=[(bi("Is the daily horoscope based on my Sun sign?", "क्या दैनिक राशिफल मेरी सूर्य राशि पर आधारित है?"),
         bi("No. Vedic astrology uses your Moon sign (Rashi), taken from where the Moon was at your birth, and the AstroDaily horoscope follows that.", "नहीं। वैदिक ज्योतिष आपकी चंद्र राशि का उपयोग करता है, जो आपके जन्म के समय चंद्र की स्थिति से तय होती है, और AstroDaily का राशिफल उसी का अनुसरण करता है।")),
@@ -105,7 +105,7 @@ GUIDES = [
      "<p>Muhurta rules differ between regions and texts. AstroDaily keeps only what several sources agree on and says so. Treat the result as an indication, and follow your family's or priest's advice where it differs.</p>",
      "<p>मुहूर्त के नियम क्षेत्रों और ग्रंथों में अलग-अलग होते हैं। AstroDaily केवल वही रखता है जिस पर कई स्रोत सहमत हैं, और यह बताता भी है। परिणाम को संकेत मानें, और जहाँ भिन्न हो वहाँ अपने परिवार या पुरोहित की सलाह मानें।</p>")),
   ],
-  faq=[(bi("Is Muhurta free?", "क्या मुहूर्त मुफ़्त है?"), bi("Muhurta is part of Premium.", "मुहूर्त प्रीमियम का हिस्सा है।")),
+  faq=[(bi("Is Muhurta free?", "क्या मुहूर्त मुफ़्त है?"), bi("The first good date for your task is free. Premium opens more dates and each day's full timings.", "आपके काम की पहली अच्छी तारीख मुफ़्त है। प्रीमियम से और तारीखें और हर दिन के पूरे समय खुलते हैं।")),
        (bi("Which place is used for the timings?", "समय के लिए कौन-सा स्थान लिया जाता है?"), bi("Your home city by default, or the place where the event will happen, which you can choose.", "डिफ़ॉल्ट रूप से आपका गृह शहर, या वह स्थान जहाँ आयोजन होगा, जिसे आप चुन सकते हैं।")),
        (bi("What is Choghadiya?", "चौघड़िया क्या है?"), bi("A traditional way of dividing the daytime and night into eight parts each, with a ruling planet and a quality: good, neutral or poor.", "दिन और रात को आठ-आठ भागों में बाँटने की परंपरागत विधि, जिसमें हर भाग का एक स्वामी ग्रह और एक गुण होता है: शुभ, सामान्य या अशुभ।"))]),
 
@@ -169,7 +169,7 @@ GUIDES = [
   ],
   faq=[(bi("What is brown noise?", "भूरा शोर क्या है?"), bi("A deep, low-pitched hum, like a distant waterfall. Many people find it settling for sleep.", "एक गहरी, धीमे सुर की गुंजन, दूर के झरने जैसी। कई लोगों को यह नींद के लिए सुकून देने वाली लगती है।")),
        (bi("Do the sounds need the internet?", "क्या ध्वनियों के लिए इंटरनेट चाहिए?"), bi("The three scene noises do not. Library recordings are streamed, so they need a connection.", "तीन दृश्यों के शोर के लिए नहीं। लाइब्रेरी की रिकॉर्डिंग स्ट्रीम होती हैं, इसलिए उनके लिए कनेक्शन चाहिए।")),
-       (bi("Is it free?", "क्या यह मुफ़्त है?"), bi("AstroDaily is free to download, and a new account gets one free answer from Dhruv. After that the app, sounds included, needs Premium.", "AstroDaily डाउनलोड करना मुफ़्त है, और नए खाते को ध्रुव से एक जवाब मुफ़्त मिलता है। उसके बाद ध्वनियों समेत ऐप के लिए प्रीमियम लेना होता है।"))]),
+       (bi("Is it free?", "क्या यह मुफ़्त है?"), bi("AstroDaily is free to download and use. The rain sound is free; the ocean, forest and nature sounds need Premium.", "AstroDaily डाउनलोड और इस्तेमाल करना मुफ़्त है। बारिश की ध्वनि मुफ़्त है; सागर, जंगल और प्रकृति की ध्वनियों के लिए प्रीमियम चाहिए।"))]),
 
  dict(slug="what-is-retrograde", name=bi("What is a retrograde planet?", "वक्री ग्रह क्या है?"),
   title=bi("What is a retrograde (vakri) planet? A simple explanation", "वक्री ग्रह क्या है? एक सरल व्याख्या"),

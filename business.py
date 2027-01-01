@@ -10,7 +10,7 @@ BUSINESS = {
 <p>Questions? <a href="contact.html">Contact us</a>.</p>
 """),
   "pricing": ("Pricing", """
-<p>AstroDaily is free to download, and a new account gets one free answer from Dhruv. After that you need Premium, which opens everything in the app. You buy it inside the <a href="{play}" rel="noopener">Android app</a>, through Google Play; nothing is sold on this website.</p>
+<p>AstroDaily is free to download and use. Free, you get the first good date for your question, and you can ask Dhruv 3 questions on the first day and then 1 a day. Premium opens more, with 30 Dhruv questions a day. You buy it inside the <a href="{play}" rel="noopener">Android app</a>, through Google Play; nothing is sold on this website.</p>
 <dl class="facts"><dt>Free trial</dt><dd><b>3 days</b>, on the monthly plan only, if Google Play says you are eligible</dd><dt>Monthly</dt><dd><b>₹299</b> a month</dd><dt>Yearly</dt><dd><b>₹1,299</b> a year</dd></dl>
 <h2>How payment works</h2>
 <ul>
@@ -55,7 +55,7 @@ BUSINESS = {
 <p>कोई सवाल है? <a href="contact.html">हमसे संपर्क करें</a>।</p>
 """),
   "pricing": ("कीमत", """
-<p>AstroDaily डाउनलोड करना मुफ़्त है, और नए खाते को ध्रुव से एक जवाब मुफ़्त मिलता है। उसके बाद प्रीमियम लेना होता है, जिससे ऐप की हर चीज़ खुल जाती है। इसे <a href="{play}" rel="noopener">Android ऐप</a> के अंदर Google Play के ज़रिए ख़रीदा जाता है; इस वेबसाइट पर कुछ नहीं बिकता।</p>
+<p>AstroDaily डाउनलोड और इस्तेमाल करना मुफ़्त है। मुफ़्त में आपके सवाल की पहली अच्छी तारीख मिलती है, और ध्रुव से पहले दिन 3 सवाल, फिर रोज़ 1 सवाल पूछ सकते हैं। प्रीमियम से और भी खुलता है, और ध्रुव से रोज़ 30 सवाल पूछे जा सकते हैं। इसे <a href="{play}" rel="noopener">Android ऐप</a> के अंदर Google Play के ज़रिए ख़रीदा जाता है; इस वेबसाइट पर कुछ नहीं बिकता।</p>
 <dl class="facts"><dt>मुफ़्त ट्रायल</dt><dd><b>3 दिन</b>, सिर्फ़ मासिक प्लान पर, अगर Google Play आपको योग्य मानता है</dd><dt>मासिक</dt><dd><b>₹299</b> हर महीने</dd><dt>वार्षिक</dt><dd><b>₹1,299</b> हर साल</dd></dl>
 <h2>भुगतान कैसे होता है</h2>
 <ul>
