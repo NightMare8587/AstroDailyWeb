@@ -169,7 +169,7 @@ GUIDES = [
   ],
   faq=[(bi("What is brown noise?", "भूरा शोर क्या है?"), bi("A deep, low-pitched hum, like a distant waterfall. Many people find it settling for sleep.", "एक गहरी, धीमे सुर की गुंजन, दूर के झरने जैसी। कई लोगों को यह नींद के लिए सुकून देने वाली लगती है।")),
        (bi("Do the sounds need the internet?", "क्या ध्वनियों के लिए इंटरनेट चाहिए?"), bi("The three scene noises do not. Library recordings are streamed, so they need a connection.", "तीन दृश्यों के शोर के लिए नहीं। लाइब्रेरी की रिकॉर्डिंग स्ट्रीम होती हैं, इसलिए उनके लिए कनेक्शन चाहिए।")),
-       (bi("Is it free?", "क्या यह मुफ़्त है?"), bi("AstroDaily is free to download and use. The rain sound is free; the ocean, forest and nature sounds need Premium.", "AstroDaily डाउनलोड और इस्तेमाल करना मुफ़्त है। बारिश की ध्वनि मुफ़्त है; सागर, जंगल और प्रकृति की ध्वनियों के लिए प्रीमियम चाहिए।"))]),
+       (bi("Is it free?", "क्या यह मुफ़्त है?"), bi("AstroDaily is free to download and use. Premium opens all the sounds.", "AstroDaily डाउनलोड और इस्तेमाल करना मुफ़्त है। प्रीमियम से सभी ध्वनियाँ खुलती हैं।"))]),
 
  dict(slug="what-is-retrograde", name=bi("What is a retrograde planet?", "वक्री ग्रह क्या है?"),
   title=bi("What is a retrograde (vakri) planet? A simple explanation", "वक्री ग्रह क्या है? एक सरल व्याख्या"),
