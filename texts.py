@@ -30,7 +30,7 @@ DOCS = {
 <li><b>Subscription:</b> your plan, when it ends, whether it renews, and the store's purchase or subscription id. Google Play takes the payment; we never see or hold your card or bank details.</li>
 <li><b>Offers:</b> We keep when you last opened the Premium page and use that and your Dhruv usage to decide when to send occasional Premium offers. You can turn them off with the Offers switch in Me.</li>
 <li><b>Consent:</b> which version of these terms you agreed to, and when.</li>
-<li><b>Usage and crashes:</b> which screens and features you use (for example opening a tab or playing a sound), your language, whether you have Premium, and crash reports with your phone model and Android version. This never includes your name, birth details or chat messages, and it is collected only after you sign in and agree to these terms. Installs, opens and free-trial starts also go to Meta (see below) so we can tell whether our ads work.</li>
+<li><b>Usage and crashes:</b> which screens and features you use (for example opening a tab or playing a sound), your language, whether you have Premium, and crash reports with your phone model and Android version. This never includes your name, birth details or chat messages, and it is collected only after you sign in and agree to these terms. Installs, opens, free-trial starts and your phone's advertising ID also go to Meta (see below) so we can tell whether our ads work.</li>
 </ul>
 <p>We do not store your IP address (it is used briefly in memory to limit abuse).</p>
 
@@ -44,7 +44,7 @@ DOCS = {
 <li>If you paid through <b>Razorpay</b> in the past, it received your email address and the payment details you entered in its checkout.</li>
 <li><b>Google (Firebase)</b> delivers push notifications once you allow them on your phone.</li>
 <li><b>Google (Firebase Analytics and Crashlytics)</b> receives that usage and crash information.</li>
-<li><b>Meta (Facebook SDK)</b> receives app installs and opens, that a free trial started and its price, and an identifier the SDK makes for the app, so we can measure our own ads on Facebook and Instagram. It is switched on only after you sign in and agree, and off when you sign out.</li>
+<li><b>Meta (Facebook SDK)</b> receives app installs and opens, that a free trial started and its price, your phone's advertising ID, and an identifier the SDK makes for the app, so we can measure our own ads on Facebook and Instagram. It is switched on only after you sign in and agree, and off when you sign out. You can delete or reset the advertising ID in your Android settings.</li>
 <li><b>Railway</b> hosts our servers and database. Data may be stored outside India.</li>
 <li><b>GitHub</b> hosts the sound files. When a sound loads, GitHub can see your device's IP address, as with any web file.</li>
 <li>Messages about self-harm are never sent to the model. They get a fixed reply with the Tele-MANAS helpline.</li>
@@ -159,7 +159,7 @@ DOCS = {
 <li><b>सदस्यता:</b> आपकी योजना, वह कब समाप्त होती है, क्या वह नवीनीकृत होती है, और स्टोर की खरीद या सदस्यता आईडी। भुगतान Google Play लेता है; हम आपके कार्ड या बैंक का विवरण न देखते हैं, न रखते हैं।</li>
 <li><b>ऑफ़र:</b> हम रखते हैं कि आपने प्रीमियम पेज आख़िरी बार कब खोला, और उसी तथा अपने ध्रुव उपयोग के आधार पर तय करते हैं कि कभी-कभार प्रीमियम ऑफ़र कब भेजने हैं। आप उन्हें Me में ऑफ़र स्विच से बंद कर सकते हैं।</li>
 <li><b>सहमति:</b> आपने इन शर्तों के किस संस्करण पर सहमति दी, और कब।</li>
-<li><b>उपयोग और क्रैश:</b> आप कौन-सी स्क्रीन और सुविधाएँ इस्तेमाल करते हैं (जैसे कोई टैब खोलना या ध्वनि बजाना), आपकी भाषा, क्या आपके पास प्रीमियम है, और आपके फ़ोन के मॉडल व Android संस्करण के साथ क्रैश रिपोर्ट। इसमें आपका नाम, जन्म जानकारी या चैट संदेश कभी शामिल नहीं होते, और यह केवल साइन-इन करने और इन शर्तों पर सहमति देने के बाद इकट्ठा होता है। ऐप इंस्टॉल होने, खुलने और मुफ़्त ट्रायल शुरू होने की जानकारी Meta को भी जाती है (नीचे देखें), ताकि हम जान सकें कि हमारे विज्ञापन काम करते हैं या नहीं।</li>
+<li><b>उपयोग और क्रैश:</b> आप कौन-सी स्क्रीन और सुविधाएँ इस्तेमाल करते हैं (जैसे कोई टैब खोलना या ध्वनि बजाना), आपकी भाषा, क्या आपके पास प्रीमियम है, और आपके फ़ोन के मॉडल व Android संस्करण के साथ क्रैश रिपोर्ट। इसमें आपका नाम, जन्म जानकारी या चैट संदेश कभी शामिल नहीं होते, और यह केवल साइन-इन करने और इन शर्तों पर सहमति देने के बाद इकट्ठा होता है। ऐप इंस्टॉल होने, खुलने और मुफ़्त ट्रायल शुरू होने की जानकारी और आपके फ़ोन की विज्ञापन आईडी Meta को भी जाती है (नीचे देखें), ताकि हम जान सकें कि हमारे विज्ञापन काम करते हैं या नहीं।</li>
 </ul>
 <p>हम आपका IP पता संग्रहीत नहीं करते (दुरुपयोग रोकने के लिए उसे केवल थोड़ी देर मेमोरी में इस्तेमाल किया जाता है)।</p>
 
@@ -173,7 +173,7 @@ DOCS = {
 <li>अगर आपने पहले <b>Razorpay</b> से भुगतान किया था, तो उसे आपका ईमेल पता और उसके भुगतान पेज पर डाली गई जानकारी मिली थी।</li>
 <li><b>Google (Firebase)</b> आपके फ़ोन पर अनुमति देने के बाद पुश नोटिफ़िकेशन पहुँचाता है।</li>
 <li><b>Google (Firebase Analytics और Crashlytics)</b> को यह उपयोग और क्रैश जानकारी मिलती है।</li>
-<li><b>Meta (Facebook SDK)</b> को यह जानकारी मिलती है कि ऐप इंस्टॉल हुआ और खोला गया, मुफ़्त ट्रायल शुरू हुआ और उसकी कीमत, और SDK का ऐप के लिए बनाया गया एक पहचान-कोड, ताकि हम Facebook और Instagram पर अपने विज्ञापनों को माप सकें। यह साइन-इन और सहमति के बाद ही चालू होता है, और साइन-आउट पर बंद हो जाता है।</li>
+<li><b>Meta (Facebook SDK)</b> को यह जानकारी मिलती है कि ऐप इंस्टॉल हुआ और खोला गया, मुफ़्त ट्रायल शुरू हुआ और उसकी कीमत, आपके फ़ोन की विज्ञापन आईडी, और SDK का ऐप के लिए बनाया गया एक पहचान-कोड, ताकि हम Facebook और Instagram पर अपने विज्ञापनों को माप सकें। यह साइन-इन और सहमति के बाद ही चालू होता है, और साइन-आउट पर बंद हो जाता है। आप अपने Android की सेटिंग में विज्ञापन आईडी हटा या रीसेट कर सकते हैं।</li>
 <li><b>Railway</b> हमारे सर्वर और डेटाबेस होस्ट करता है। डेटा भारत के बाहर भी संग्रहीत हो सकता है।</li>
 <li><b>GitHub</b> ध्वनि फ़ाइलें होस्ट करता है। कोई ध्वनि लोड होने पर, किसी भी वेब फ़ाइल की तरह, GitHub आपके डिवाइस का IP पता देख सकता है।</li>
 <li>खुद को नुकसान पहुँचाने से जुड़े संदेश कभी मॉडल को नहीं भेजे जाते। उन्हें Tele-MANAS हेल्पलाइन के साथ एक तय जवाब मिलता है।</li>
