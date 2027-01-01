@@ -49,7 +49,7 @@ GUIDES = [
   ],
   faq=[(bi("Do I need my birth time?", "क्या मुझे जन्म समय चाहिए?"), bi("For the Lagna, the houses and most charts, yes. Without it AstroDaily can still work from your Moon sign, but a few things (like the Lagna) need the time.", "लग्न, भाव और ज़्यादातर कुंडलियों के लिए हाँ। इसके बिना AstroDaily आपकी चंद्र राशि से काम कर सकता है, पर कुछ चीज़ों (जैसे लग्न) के लिए समय चाहिए।")),
        (bi("Which zodiac does AstroDaily use?", "AstroDaily कौन-सी राशिचक्र प्रणाली प्रयोग करता है?"), bi("The sidereal zodiac used in Vedic astrology, not the tropical one used in Western horoscopes. That is why your sign here can differ from a Western Sun sign.", "वैदिक ज्योतिष में प्रयुक्त निरयन राशिचक्र, न कि पश्चिमी राशिफलों वाला सायन। इसीलिए यहाँ आपकी राशि पश्चिमी सूर्य राशि से अलग हो सकती है।")),
-       (bi("Can I keep charts for family?", "क्या मैं परिवार की कुंडलियाँ रख सकता हूँ?"), bi("Yes, up to five birth profiles, so you can keep charts for family members too.", "हाँ, अधिकतम पाँच जन्म प्रोफ़ाइल तक, ताकि आप परिवार के सदस्यों की कुंडलियाँ भी रख सकें।"))]),
+       (bi("Can I keep charts for family?", "क्या मैं परिवार की कुंडलियाँ रख सकता हूँ?"), bi("Yes, up to 10 people including you, so you can keep charts for family members too.", "हाँ, आपको मिलाकर अधिकतम 10 लोगों तक, ताकि आप परिवार के सदस्यों की कुंडलियाँ भी रख सकें।"))]),
 
  dict(slug="yogas-doshas", name=bi("Yogas and doshas", "योग और दोष"),
   title=bi("Yogas and doshas: Mangal Dosha, Kaal Sarp, Gajakesari, Sade Sati", "योग और दोष: मंगल दोष, कालसर्प, गजकेसरी, साढ़ेसाती"),

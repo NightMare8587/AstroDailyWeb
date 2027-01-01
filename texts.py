@@ -21,16 +21,16 @@ DOCS = {
 <ul>
 <li><b>Sign-in:</b> your Google account id, email, name and picture link.</li>
 <li><b>About you:</b> first name, last name, date of birth, gender (optional), language, and your home city.</li>
-<li><b>Birth profiles:</b> the birth date, time and place (with its coordinates) that you enter for yourself or family, up to 5.</li>
+<li><b>Birth profiles:</b> the birth date, time and place (with its coordinates) that you enter for yourself or family, up to 10 people including you.</li>
 <li><b>Chat:</b> the messages you send Dhruv and its replies, so a conversation can continue.</li>
-<li><b>Chat photos (coming feature):</b> if you attach a photo, it is sent to Google Gemini with your message to write the answer. We do not save the photo itself; the chat keeps only a "[photo]" marker and your text. Do not send photos of documents or people you do not have permission to share.</li>
+<li><b>Chat photos:</b> if you attach a photo, it is sent to Google Gemini with your message to write the answer. We do not save the photo itself; the chat keeps only a "[photo]" marker and your text. Do not send photos of documents or people you do not have permission to share.</li>
 <li>On Android, you can ask Dhruv from a notification, and the question and reply are saved in your chat.</li>
 <li><b>Feedback:</b> thumbs up or down on a day's card, and whether it felt accurate.</li>
 <li><b>Reminders:</b> once you allow notifications on your phone, the daily reminder, planet alerts and a few extra tips (birthday, Moon days, a Sunday week preview, a bedtime sound reminder and an evening look at tomorrow, at most one a day) are on by default, and a weekday worship reminder is there if you turn it on, and you can switch them off in the Me tab. The latest messages we sent you are kept for up to 30 days so the bell in the app can show one you missed. We keep your reminder time and your phone's notification token.</li>
 <li><b>Subscription:</b> your plan, when it ends, whether it renews, and the store's purchase or subscription id. Google Play takes the payment; we never see or hold your card or bank details.</li>
 <li><b>Offers:</b> We keep when you last opened the Premium page and use that and your Dhruv usage to decide when to send occasional Premium offers. You can turn them off with the Offers switch in Me.</li>
 <li><b>Consent:</b> which version of these terms you agreed to, and when.</li>
-<li><b>Usage and crashes:</b> which screens and features you use (for example opening a tab or playing a sound), your language, whether you have Premium, and crash reports with your phone model and Android version. This never includes your name, birth details or chat messages, and it is collected only after you sign in and agree to these terms. It also records whether the app was installed or opened after one of our ads, together with your phone's advertising ID, which goes to Meta (see below) so we can tell whether our ads work.</li>
+<li><b>Usage and crashes:</b> which screens and features you use (for example opening a tab or playing a sound), your language, whether you have Premium, and crash reports with your phone model and Android version. This never includes your name, birth details or chat messages, and it is collected only after you sign in and agree to these terms. Installs, opens and free-trial starts also go to Meta (see below) so we can tell whether our ads work.</li>
 </ul>
 <p>We do not store your IP address (it is used briefly in memory to limit abuse).</p>
 
@@ -44,7 +44,7 @@ DOCS = {
 <li>If you paid through <b>Razorpay</b> in the past, it received your email address and the payment details you entered in its checkout.</li>
 <li><b>Google (Firebase)</b> delivers push notifications once you allow them on your phone.</li>
 <li><b>Google (Firebase Analytics and Crashlytics)</b> receives that usage and crash information.</li>
-<li><b>Meta (Facebook SDK)</b> receives whether the app was installed or opened and your phone's advertising ID, so we can measure our own ads on Facebook and Instagram. It is switched on only after you sign in and agree, and off when you sign out.</li>
+<li><b>Meta (Facebook SDK)</b> receives app installs and opens, that a free trial started and its price, and an identifier the SDK makes for the app, so we can measure our own ads on Facebook and Instagram. It is switched on only after you sign in and agree, and off when you sign out.</li>
 <li><b>Railway</b> hosts our servers and database. Data may be stored outside India.</li>
 <li><b>GitHub</b> hosts the sound files. When a sound loads, GitHub can see your device's IP address, as with any web file.</li>
 <li>Messages about self-harm are never sent to the model. They get a fixed reply with the Tele-MANAS helpline.</li>
@@ -150,16 +150,16 @@ DOCS = {
 <ul>
 <li><b>साइन-इन:</b> आपके Google खाते की आईडी, ईमेल, नाम और तस्वीर का लिंक।</li>
 <li><b>आपके बारे में:</b> पहला नाम, अंतिम नाम, जन्म तिथि, लिंग (वैकल्पिक), भाषा और आपका गृह शहर।</li>
-<li><b>जन्म प्रोफ़ाइल:</b> जो जन्म तिथि, समय और स्थान (निर्देशांक सहित) आप अपने या परिवार के लिए डालते हैं, अधिकतम 5।</li>
-<li><b>चैट:</b> Dhruv को भेजे आपके संदेश और उसके जवाब, ताकि बातचीत आगे जारी रह सके।</li>
-<li><b>चैट फ़ोटो (आने वाली सुविधा):</b> यदि आप कोई फ़ोटो जोड़ते हैं, तो वह जवाब लिखने के लिए आपके संदेश के साथ Google Gemini को भेजी जाती है। हम फ़ोटो अपने पास नहीं रखते; चैट में केवल "[photo]" का निशान और आपका टेक्स्ट रहता है। दस्तावेज़ों या ऐसे लोगों की फ़ोटो न भेजें जिन्हें साझा करने की अनुमति आपके पास नहीं है।</li>
-<li>Android पर, आप नोटिफ़िकेशन से Dhruv से पूछ सकते हैं, और सवाल व जवाब आपकी चैट में सहेजे जाते हैं।</li>
+<li><b>जन्म प्रोफ़ाइल:</b> जो जन्म तिथि, समय और स्थान (निर्देशांक सहित) आप अपने या परिवार के लिए डालते हैं, आपको मिलाकर अधिकतम 10 लोग।</li>
+<li><b>चैट:</b> ध्रुव को भेजे आपके संदेश और उसके जवाब, ताकि बातचीत आगे जारी रह सके।</li>
+<li><b>चैट फ़ोटो:</b> यदि आप कोई फ़ोटो जोड़ते हैं, तो वह जवाब लिखने के लिए आपके संदेश के साथ Google Gemini को भेजी जाती है। हम फ़ोटो अपने पास नहीं रखते; चैट में केवल "[photo]" का निशान और आपका टेक्स्ट रहता है। दस्तावेज़ों या ऐसे लोगों की फ़ोटो न भेजें जिन्हें साझा करने की अनुमति आपके पास नहीं है।</li>
+<li>Android पर, आप नोटिफ़िकेशन से ध्रुव से पूछ सकते हैं, और सवाल व जवाब आपकी चैट में सहेजे जाते हैं।</li>
 <li><b>प्रतिक्रिया:</b> किसी दिन के कार्ड पर पसंद या नापसंद, और वह सटीक लगा या नहीं।</li>
 <li><b>रिमाइंडर:</b> जब आप अपने फ़ोन पर नोटिफ़िकेशन की अनुमति देते हैं, तो दैनिक रिमाइंडर और ग्रह अलर्ट डिफ़ॉल्ट रूप से चालू रहते हैं, और आप उन्हें Me टैब में बंद कर सकते हैं। हम आपका रिमाइंडर समय और आपके फ़ोन का नोटिफ़िकेशन टोकन रखते हैं।</li>
 <li><b>सदस्यता:</b> आपकी योजना, वह कब समाप्त होती है, क्या वह नवीनीकृत होती है, और स्टोर की खरीद या सदस्यता आईडी। भुगतान Google Play लेता है; हम आपके कार्ड या बैंक का विवरण न देखते हैं, न रखते हैं।</li>
-<li><b>ऑफ़र:</b> हम रखते हैं कि आपने प्रीमियम पेज आख़िरी बार कब खोला, और उसी तथा अपने Dhruv उपयोग के आधार पर तय करते हैं कि कभी-कभार प्रीमियम ऑफ़र कब भेजने हैं। आप उन्हें Me में ऑफ़र स्विच से बंद कर सकते हैं।</li>
+<li><b>ऑफ़र:</b> हम रखते हैं कि आपने प्रीमियम पेज आख़िरी बार कब खोला, और उसी तथा अपने ध्रुव उपयोग के आधार पर तय करते हैं कि कभी-कभार प्रीमियम ऑफ़र कब भेजने हैं। आप उन्हें Me में ऑफ़र स्विच से बंद कर सकते हैं।</li>
 <li><b>सहमति:</b> आपने इन शर्तों के किस संस्करण पर सहमति दी, और कब।</li>
-<li><b>उपयोग और क्रैश:</b> आप कौन-सी स्क्रीन और सुविधाएँ इस्तेमाल करते हैं (जैसे कोई टैब खोलना या ध्वनि बजाना), आपकी भाषा, क्या आपके पास प्रीमियम है, और आपके फ़ोन के मॉडल व Android संस्करण के साथ क्रैश रिपोर्ट। इसमें आपका नाम, जन्म जानकारी या चैट संदेश कभी शामिल नहीं होते, और यह केवल साइन-इन करने और इन शर्तों पर सहमति देने के बाद इकट्ठा होता है। इसमें यह भी दर्ज होता है कि हमारा कोई विज्ञापन देखने के बाद ऐप इंस्टॉल या खोला गया या नहीं, और आपके फ़ोन की विज्ञापन आईडी, जो Meta को जाती है (नीचे देखें), ताकि हम जान सकें कि हमारे विज्ञापन काम करते हैं या नहीं।</li>
+<li><b>उपयोग और क्रैश:</b> आप कौन-सी स्क्रीन और सुविधाएँ इस्तेमाल करते हैं (जैसे कोई टैब खोलना या ध्वनि बजाना), आपकी भाषा, क्या आपके पास प्रीमियम है, और आपके फ़ोन के मॉडल व Android संस्करण के साथ क्रैश रिपोर्ट। इसमें आपका नाम, जन्म जानकारी या चैट संदेश कभी शामिल नहीं होते, और यह केवल साइन-इन करने और इन शर्तों पर सहमति देने के बाद इकट्ठा होता है। ऐप इंस्टॉल होने, खुलने और मुफ़्त ट्रायल शुरू होने की जानकारी Meta को भी जाती है (नीचे देखें), ताकि हम जान सकें कि हमारे विज्ञापन काम करते हैं या नहीं।</li>
 </ul>
 <p>हम आपका IP पता संग्रहीत नहीं करते (दुरुपयोग रोकने के लिए उसे केवल थोड़ी देर मेमोरी में इस्तेमाल किया जाता है)।</p>
 
@@ -169,11 +169,11 @@ DOCS = {
 <h2>और कौन देखता है</h2>
 <ul>
 <li><b>आपकी जन्म जानकारी कोई और नहीं देखता।</b> हम आपका डेटा बेचते नहीं और ऐप के अंदर कोई विज्ञापन नहीं दिखाते।</li>
-<li><b>Google</b> साइन-इन और भुगतान (Google Play) संभालता है। वही AI मॉडल (Gemini) भी चलाता है जो Dhruv के जवाब लिखता है। आपका चैट संदेश और हाल की बातचीत, आपके दिन और कुंडली के एक छोटे सार (चंद्र राशि, जन्म नक्षत्र, लग्न, वर्तमान दशा, आज का स्कोर और समय, और आपका शहर) के साथ Gemini को जाते हैं, और जब आप अनुकूलता पूछते हैं या किसी सहेजे व्यक्ति का नाम लेते हैं, तो आपके सहेजे लोगों के नाम उनकी चंद्र राशि, जन्म नक्षत्र और अनुकूलता स्कोर के साथ। यदि आप कोई फ़ोटो जोड़ते हैं, तो वह फ़ोटो उस संदेश के साथ जवाब देने के लिए Gemini को भेजी जाती है; हम फ़ोटो नहीं रखते। हम आपका नाम, ईमेल, जन्म तिथि, जन्म समय या निर्देशांक <b>नहीं</b> भेजते।</li>
+<li><b>Google</b> साइन-इन और भुगतान (Google Play) संभालता है। वही AI मॉडल (Gemini) भी चलाता है जो ध्रुव के जवाब लिखता है। आपका चैट संदेश और हाल की बातचीत, आपके दिन और कुंडली के एक छोटे सार (चंद्र राशि, जन्म नक्षत्र, लग्न, वर्तमान दशा, आज का स्कोर और समय, और आपका शहर) के साथ Gemini को जाते हैं, और जब आप अनुकूलता पूछते हैं या किसी सहेजे व्यक्ति का नाम लेते हैं, तो आपके सहेजे लोगों के नाम उनकी चंद्र राशि, जन्म नक्षत्र और अनुकूलता स्कोर के साथ। यदि आप कोई फ़ोटो जोड़ते हैं, तो वह फ़ोटो उस संदेश के साथ जवाब देने के लिए Gemini को भेजी जाती है; हम फ़ोटो नहीं रखते। हम आपका नाम, ईमेल, जन्म तिथि, जन्म समय या निर्देशांक <b>नहीं</b> भेजते।</li>
 <li>अगर आपने पहले <b>Razorpay</b> से भुगतान किया था, तो उसे आपका ईमेल पता और उसके भुगतान पेज पर डाली गई जानकारी मिली थी।</li>
 <li><b>Google (Firebase)</b> आपके फ़ोन पर अनुमति देने के बाद पुश नोटिफ़िकेशन पहुँचाता है।</li>
 <li><b>Google (Firebase Analytics और Crashlytics)</b> को यह उपयोग और क्रैश जानकारी मिलती है।</li>
-<li><b>Meta (Facebook SDK)</b> को यह जानकारी मिलती है कि ऐप इंस्टॉल या खोला गया या नहीं, और आपके फ़ोन की विज्ञापन आईडी, ताकि हम Facebook और Instagram पर अपने विज्ञापनों को माप सकें। यह साइन-इन और सहमति के बाद ही चालू होता है, और साइन-आउट पर बंद हो जाता है।</li>
+<li><b>Meta (Facebook SDK)</b> को यह जानकारी मिलती है कि ऐप इंस्टॉल हुआ और खोला गया, मुफ़्त ट्रायल शुरू हुआ और उसकी कीमत, और SDK का ऐप के लिए बनाया गया एक पहचान-कोड, ताकि हम Facebook और Instagram पर अपने विज्ञापनों को माप सकें। यह साइन-इन और सहमति के बाद ही चालू होता है, और साइन-आउट पर बंद हो जाता है।</li>
 <li><b>Railway</b> हमारे सर्वर और डेटाबेस होस्ट करता है। डेटा भारत के बाहर भी संग्रहीत हो सकता है।</li>
 <li><b>GitHub</b> ध्वनि फ़ाइलें होस्ट करता है। कोई ध्वनि लोड होने पर, किसी भी वेब फ़ाइल की तरह, GitHub आपके डिवाइस का IP पता देख सकता है।</li>
 <li>खुद को नुकसान पहुँचाने से जुड़े संदेश कभी मॉडल को नहीं भेजे जाते। उन्हें Tele-MANAS हेल्पलाइन के साथ एक तय जवाब मिलता है।</li>
@@ -200,13 +200,13 @@ DOCS = {
 """),
   "terms": ("नियम और शर्तें", """
 <h2>AstroDaily क्या है</h2>
-<p>AstroDaily आपको रोज़ का वैदिक राशिफल, दिन के अच्छे और टालने वाले समय, जन्म कुंडली, एक 3D सौरमंडल, शांत ध्वनियाँ, और Dhruv नाम का एक AI ज्योतिषी देता है जिससे आप सवाल पूछ सकते हैं। यह चिंतन और रुचि के लिए बना है।</p>
+<p>AstroDaily आपको रोज़ का वैदिक राशिफल, दिन के अच्छे और टालने वाले समय, जन्म कुंडली, एक 3D सौरमंडल, शांत ध्वनियाँ, और ध्रुव नाम का एक AI ज्योतिषी देता है जिससे आप सवाल पूछ सकते हैं। यह चिंतन और रुचि के लिए बना है।</p>
 
 <h2>यह सलाह नहीं है</h2>
 <ul>
 <li>ऐप में कुछ भी चिकित्सा, कानूनी, वित्तीय या मानसिक स्वास्थ्य की सलाह नहीं है। इनके फ़ैसलों के लिए इसका इस्तेमाल न करें।</li>
-<li>राशिफल का लिखा हुआ, स्कोर और समय मार्गदर्शन के लिए हैं। ये पारंपरिक नियमों पर आधारित हैं और कोई गारंटी नहीं हैं।</li>
-<li>Dhruv एक AI है, कोई व्यक्ति या ज्योतिषी नहीं। उससे गलतियाँ हो सकती हैं। ज़रूरी बातें खुद जाँच लें।</li>
+<li>राशिफल का लिखा पाठ, स्कोर और समय मार्गदर्शन के लिए हैं। ये पारंपरिक नियमों पर आधारित हैं और कोई गारंटी नहीं हैं।</li>
+<li>ध्रुव एक AI है, कोई व्यक्ति या ज्योतिषी नहीं। उससे गलतियाँ हो सकती हैं। ज़रूरी बातें खुद जाँच लें।</li>
 <li>यदि आप असुरक्षित महसूस करते हैं या खुद को नुकसान पहुँचाने की सोच रहे हैं, तो कृपया Tele-MANAS 14416 पर, या आपात स्थिति में 112 पर कॉल करें।</li>
 </ul>
 
@@ -269,7 +269,7 @@ DOCS = {
 <li><b>प्रीमियम कैसे रद्द करूँ?</b> Google Play में "पेमेंट और सदस्यताएं" (Payments and subscriptions) खोलें, फिर "सदस्यताएं" में AstroDaily चुनकर रद्द करें। ऐप हटाने से सदस्यता रद्द नहीं होती। चुकाई अवधि या ट्रायल के अंत तक प्रीमियम बना रहता है। <a href="refunds.html">रद्द करना और रिफ़ंड</a> देखें।</li>
 <li><b>मैंने पहले Razorpay से भुगतान किया था।</b> हमें लिखें, हम मदद करेंगे।</li>
 <li><b>राशिफल या कोई समय गलत लग रहा है।</b> ये मार्गदर्शन के लिए हैं, पारंपरिक नियमों पर आधारित हैं और कोई गारंटी नहीं हैं। हमें तारीख और जो गलत लगा वह बताएँ।</li>
-<li><b>क्या Dhruv असली ज्योतिषी है?</b> नहीं, Dhruv एक AI है और उससे गलतियाँ हो सकती हैं।</li>
+<li><b>क्या ध्रुव असली ज्योतिषी है?</b> नहीं, ध्रुव एक AI है और उससे गलतियाँ हो सकती हैं।</li>
 </ul>
 """),
  },

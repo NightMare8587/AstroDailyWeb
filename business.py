@@ -30,8 +30,8 @@ BUSINESS = {
 </ol>
 <p>Cancelling stops the next payment. You keep Premium until the end of the time you have paid for. To pay nothing, cancel before the 3-day free trial ends. Deleting the app or your AstroDaily account does not cancel the subscription.</p>
 <h2>Refunds</h2>
-<p>All payments are made through Google Play, so refund requests go through Google Play and follow its refund policy. See <a href="https://support.google.com/googleplay/answer/2479637?hl=en" rel="noopener">Google Play's refund help</a>.</p>
-<p>If you need help, write to <a href="mailto:{email}">{email}</a> from the email address you use in the app, with the date, the amount and the order number from your Google Play receipt.</p>
+<p>Payments for Premium are made through Google Play, so refund requests go through Google Play and follow its refund policy. See <a href="https://support.google.com/googleplay/answer/2479637?hl=en" rel="noopener">Google Play's refund help</a>.</p>
+<p>If you need help, write to <a href="mailto:{email}">{email}</a> from the email address you use in the app, with the date, the amount and the order number from your Google Play receipt. If you paid through Razorpay in the past, write to us.</p>
 """),
   "contact": ("Contact us", """
 <p>For questions about the app, a payment, a refund or your data, write to us. You can write in English or Hindi.</p>
@@ -73,10 +73,10 @@ BUSINESS = {
 <li><b>पेमेंट और सदस्यताएं</b> (Payments and subscriptions), फिर <b>सदस्यताएं</b> (Subscriptions) पर टैप करें।</li>
 <li>AstroDaily चुनें और रद्द करें।</li>
 </ol>
-<p>रद्द करने से अगला भुगतान रुक जाता है। जितने समय का भुगतान हो चुका है, उसके अंत तक प्रीमियम चलता रहता है। कुछ भी न देना हो, तो 3 दिन का मुफ़्त ट्रायल ख़त्म होने से पहले रद्द करें। ऐप या अपना AstroDaily खाता हटाने से सदस्यता रद्द नहीं होती।</p>
+<p>रद्द करने से अगला भुगतान रुक जाता है। जितने समय का भुगतान हो चुका है, उसके अंत तक प्रीमियम चलता रहता है। अगर कुछ नहीं चुकाना चाहते, तो 3 दिन का मुफ़्त ट्रायल ख़त्म होने से पहले रद्द करें। ऐप या अपना AstroDaily खाता हटाने से सदस्यता रद्द नहीं होती।</p>
 <h2>रिफ़ंड</h2>
-<p>सारे भुगतान Google Play से होते हैं, इसलिए रिफ़ंड का अनुरोध Google Play के ज़रिए होता है और उस पर Google Play की रिफ़ंड नीति लागू होती है। <a href="https://support.google.com/googleplay/answer/2479637?hl=hi" rel="noopener">Google Play की रिफ़ंड सहायता</a> देखें।</p>
-<p>मदद चाहिए, तो ऐप में इस्तेमाल होने वाले ईमेल से <a href="mailto:{email}">{email}</a> पर लिखें, और तारीख, रकम और Google Play की रसीद वाला ऑर्डर नंबर बताएँ।</p>
+<p>प्रीमियम का भुगतान Google Play से होता है, इसलिए रिफ़ंड का अनुरोध Google Play के ज़रिए होता है और उस पर Google Play की रिफ़ंड नीति लागू होती है। <a href="https://support.google.com/googleplay/answer/2479637?hl=hi" rel="noopener">Google Play की रिफ़ंड सहायता</a> देखें।</p>
+<p>मदद चाहिए, तो ऐप में इस्तेमाल होने वाले ईमेल से <a href="mailto:{email}">{email}</a> पर लिखें, और तारीख, रकम और Google Play की रसीद वाला ऑर्डर नंबर बताएँ। अगर आपने पहले Razorpay से भुगतान किया था, तो हमें लिखें।</p>
 """),
   "contact": ("संपर्क करें", """
 <p>ऐप, भुगतान, रिफ़ंड या अपने डेटा के बारे में कोई भी सवाल हो, हमें लिखें। आप हिंदी या अंग्रेज़ी में लिख सकते हैं।</p>
