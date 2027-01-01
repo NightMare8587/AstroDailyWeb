@@ -18,16 +18,16 @@ GUIDES = [
    (bi("Moon sign or full chart", "चंद्र राशि या पूरी कुंडली"), bi(
      "<p>If you only give a Moon sign, the day is worked out from the Moon and that sign. If you add your birth date, time and place, the app builds your full chart and the day becomes personal: your Lagna, your houses and your running period (dasha) all come into it.</p>",
      "<p>यदि आप केवल चंद्र राशि बताते हैं, तो दिन चंद्र और उसी राशि से निकाला जाता है। यदि आप जन्म तिथि, समय और स्थान जोड़ते हैं, तो ऐप आपकी पूरी कुंडली बनाता है और दिन व्यक्तिगत हो जाता है: आपका लग्न, आपके भाव और आपकी चल रही दशा सब इसमें आते हैं।</p>")),
-   (bi("Free and Premium", "मुफ़्त और प्रीमियम"), bi(
-     "<p>The score, the area bars and the opening of the written horoscope are free, along with one planet card. Premium opens the whole written horoscope, every planet card, the better and easier times, and the calendar beyond tomorrow.</p>",
-     "<p>स्कोर, क्षेत्रों की पट्टियाँ और लिखे राशिफल की शुरुआत मुफ़्त हैं, साथ में एक ग्रह कार्ड। प्रीमियम में पूरा लिखा राशिफल, हर ग्रह कार्ड, बेहतर और आसान समय, और कल के बाद का कैलेंडर खुलता है।</p>")),
+   (bi("Free answer and Premium", "मुफ़्त जवाब और प्रीमियम"), bi(
+     "<p>AstroDaily is free to download, and a new account gets one free answer from Dhruv. After that you need Premium, which opens the whole written horoscope, every planet card, the better and easier times and the calendar. See <a href=\"{L}/pricing.html\">Pricing</a>.</p>",
+     "<p>AstroDaily डाउनलोड करना मुफ़्त है, और नए खाते को ध्रुव से एक जवाब मुफ़्त मिलता है। उसके बाद प्रीमियम लेना होता है, जिससे पूरा लिखा राशिफल, हर ग्रह कार्ड, बेहतर और आसान समय और कैलेंडर खुलते हैं। <a href=\"{L}/pricing.html\">कीमत</a> देखें।</p>")),
   ],
   faq=[(bi("Is the daily horoscope based on my Sun sign?", "क्या दैनिक राशिफल मेरी सूर्य राशि पर आधारित है?"),
         bi("No. Vedic astrology uses your Moon sign (Rashi), taken from where the Moon was at your birth, and the AstroDaily horoscope follows that.", "नहीं। वैदिक ज्योतिष आपकी चंद्र राशि का उपयोग करता है, जो आपके जन्म के समय चंद्र की स्थिति से तय होती है, और AstroDaily का राशिफल उसी का अनुसरण करता है।")),
        (bi("Is it available in Hindi?", "क्या यह हिन्दी में उपलब्ध है?"),
         bi("Yes. The whole app, including the written horoscope and planet cards, works in English and Hindi.", "हाँ। पूरा ऐप, लिखे राशिफल और ग्रह कार्ड सहित, हिन्दी और अंग्रेज़ी में काम करता है।")),
        (bi("Can the horoscope be wrong?", "क्या राशिफल गलत हो सकता है?"),
-        bi("Yes. It is guidance based on tradition, and the rules are still being checked by a Jyotish reviewer. Use it to reflect, not to decide big things.", "हाँ। यह परंपरा पर आधारित मार्गदर्शन है, और नियमों की जाँच अभी एक ज्योतिष समीक्षक कर रहे हैं। इसे सोचने के लिए इस्तेमाल करें, बड़े फ़ैसलों के लिए नहीं।"))]),
+        bi("Yes. It is for guidance, based on traditional rules, and is not a guarantee. Use it to reflect, not to decide big things.", "हाँ। यह मार्गदर्शन के लिए है, पारंपरिक नियमों पर आधारित है और कोई गारंटी नहीं है। इसे सोचने के लिए इस्तेमाल करें, बड़े फ़ैसलों के लिए नहीं।"))]),
 
  dict(slug="birth-chart", name=bi("Birth chart (Kundli)", "जन्म कुंडली"),
   title=bi("Birth chart (Kundli): houses, Lagna, dasha and divisional charts", "जन्म कुंडली: भाव, लग्न, दशा और विभागीय कुंडलियाँ"),
@@ -147,7 +147,7 @@ GUIDES = [
      "<p>आपका संदेश और हाल की बातचीत, आपके दिन और कुंडली के एक छोटे सार के साथ, Google के Gemini मॉडल को जाती है। आपका नाम, ईमेल, जन्म तिथि, जन्म समय और निर्देशांक नहीं भेजे जाते। आप कभी भी कोई बातचीत हटा सकते हैं। देखें <a href=\"{L}/privacy.html\">गोपनीयता नीति</a>।</p>")),
   ],
   faq=[(bi("Is Dhruv a real person?", "क्या ध्रुव असली व्यक्ति है?"), bi("No. Dhruv is an AI that explains your chart in plain words.", "नहीं। यह एक AI है जो आपकी कुंडली सरल शब्दों में समझाता है।")),
-       (bi("How many messages can I send?", "मैं कितने संदेश भेज सकता हूँ?"), bi("There is a daily message limit. It is higher with Premium.", "रोज़ के संदेशों की एक सीमा है। प्रीमियम के साथ यह ज़्यादा है।")),
+       (bi("How many messages can I send?", "मैं कितने संदेश भेज सकता हूँ?"), bi("There is a daily message limit.", "रोज़ के संदेशों की एक सीमा है।")),
        (bi("Can I ask about someone else?", "क्या मैं किसी और के बारे में पूछ सकता हूँ?"), bi("Yes, if you have saved their birth details as a profile, you can start a chat about that profile.", "हाँ, यदि आपने उनकी जन्म जानकारी को प्रोफ़ाइल के रूप में सहेजा है, तो आप उस प्रोफ़ाइल के बारे में चैट शुरू कर सकते हैं।"))]),
 
  dict(slug="sounds", name=bi("Sleep and focus sounds", "नींद और फ़ोकस ध्वनियाँ"),
@@ -161,15 +161,15 @@ GUIDES = [
      "<ul><li><b>Sleep:</b> deep brown noise, with a sleep timer of 15, 30 or 60 minutes, or none.</li><li><b>Focus:</b> pink noise with a 25, 45 or 60 minute timer for work.</li><li><b>Calm:</b> soft white noise to settle the day.</li></ul><p>Each opens a full-screen player with a slow breathing ring and a countdown. The noises are made inside the app, so they play with no connection.</p>",
      "<ul><li><b>नींद:</b> गहरा भूरा शोर, 15, 30 या 60 मिनट के स्लीप टाइमर के साथ, या बिना टाइमर।</li><li><b>फ़ोकस:</b> काम के लिए 25, 45 या 60 मिनट के टाइमर के साथ गुलाबी शोर।</li><li><b>शांति:</b> दिन को शांत करने के लिए कोमल सफ़ेद शोर।</li></ul><p>हर एक पूरी स्क्रीन का प्लेयर खोलता है, धीमे साँस के घेरे और उलटी गिनती के साथ। शोर ऐप के भीतर ही बनते हैं, इसलिए बिना कनेक्शन के चलते हैं।</p>")),
    (bi("The sound library", "ध्वनि लाइब्रेरी"), bi(
-     "<p>Beside the scenes there are recordings of nature: rain is free, and ocean, forest and nature ambience are part of Premium. More are added over time. Each recording is credited to its author where its licence asks for it.</p>",
-     "<p>दृश्यों के साथ प्रकृति की रिकॉर्डिंग भी हैं: बारिश मुफ़्त है, और समुद्र, जंगल और प्रकृति की ध्वनि प्रीमियम का हिस्सा हैं। समय के साथ और जुड़ती हैं। जहाँ लाइसेंस माँगता है, वहाँ हर रिकॉर्डिंग का श्रेय उसके रचनाकार को दिया जाता है।</p>")),
+     "<p>Beside the scenes there are recordings of nature: rain, ocean, forest and nature ambience. More are added over time. Each recording is credited to its author where its licence asks for it.</p>",
+     "<p>दृश्यों के साथ प्रकृति की रिकॉर्डिंग भी हैं: बारिश, समुद्र, जंगल और प्रकृति की ध्वनियाँ। समय के साथ और जुड़ती हैं। जहाँ लाइसेंस माँगता है, वहाँ हर रिकॉर्डिंग का श्रेय उसके रचनाकार को दिया जाता है।</p>")),
    (bi("Plays with the screen off", "स्क्रीन बंद होने पर भी चलती है"), bi(
      "<p>Sounds keep playing when the screen turns off or you switch apps, with a notification you can use to stop them.</p>",
      "<p>स्क्रीन बंद होने या दूसरे ऐप में जाने पर भी ध्वनियाँ बजती रहती हैं, एक नोटिफ़िकेशन के साथ जिससे आप उन्हें रोक सकते हैं।</p>")),
   ],
   faq=[(bi("What is brown noise?", "भूरा शोर क्या है?"), bi("A deep, low-pitched hum, like a distant waterfall. Many people find it settling for sleep.", "एक गहरी, धीमे सुर की गुंजन, दूर के झरने जैसी। कई लोगों को यह नींद के लिए सुकून देने वाली लगती है।")),
        (bi("Do the sounds need the internet?", "क्या ध्वनियों के लिए इंटरनेट चाहिए?"), bi("The three scene noises do not. Library recordings are streamed, so they need a connection.", "तीन दृश्यों के शोर के लिए नहीं। लाइब्रेरी की रिकॉर्डिंग स्ट्रीम होती हैं, इसलिए उनके लिए कनेक्शन चाहिए।")),
-       (bi("Is it free?", "क्या यह मुफ़्त है?"), bi("The three scenes and the rain recording are free. The rest of the library is part of Premium.", "तीन दृश्य और बारिश की रिकॉर्डिंग मुफ़्त हैं। लाइब्रेरी का बाकी हिस्सा प्रीमियम का है।"))]),
+       (bi("Is it free?", "क्या यह मुफ़्त है?"), bi("AstroDaily is free to download, and a new account gets one free answer from Dhruv. After that the app, sounds included, needs Premium.", "AstroDaily डाउनलोड करना मुफ़्त है, और नए खाते को ध्रुव से एक जवाब मुफ़्त मिलता है। उसके बाद ध्वनियों समेत ऐप के लिए प्रीमियम लेना होता है।"))]),
 
  dict(slug="what-is-retrograde", name=bi("What is a retrograde planet?", "वक्री ग्रह क्या है?"),
   title=bi("What is a retrograde (vakri) planet? A simple explanation", "वक्री ग्रह क्या है? एक सरल व्याख्या"),

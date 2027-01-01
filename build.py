@@ -14,8 +14,8 @@ OUT = Path(__file__).resolve().parent
 SITE = "https://astrodaily.co.in"
 EMAIL = "support@astrodaily.co.in"
 PLAY = {"en": "https://play.google.com/store/apps/details?id=com.consumers.astrodaily&hl=en_IN", "hi": "https://play.google.com/store/apps/details?id=com.consumers.astrodaily&hl=hi"}
-LASTMOD = "2026-12-31"  # change together with UPDATED when page text changes
-UPDATED = {"en": "31 December 2026", "hi": "31 दिसंबर 2026"}
+LASTMOD = "2027-01-01"  # change together with UPDATED when page text changes
+UPDATED = {"en": "1 January 2027", "hi": "1 जनवरी 2027"}
 
 from design import CSS, ELEMENT_HUES, GLYPHS, PLANET_ORBS, VS, icon
 from business import BUSINESS
