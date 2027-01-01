@@ -147,7 +147,7 @@ GUIDES = [
      "<p>आपका संदेश और हाल की बातचीत, आपके दिन और कुंडली के एक छोटे सार के साथ, Google के Gemini मॉडल को जाती है। आपका नाम, ईमेल, जन्म तिथि, जन्म समय और निर्देशांक नहीं भेजे जाते। आप कभी भी कोई बातचीत हटा सकते हैं। देखें <a href=\"{L}/privacy.html\">गोपनीयता नीति</a>।</p>")),
   ],
   faq=[(bi("Is Dhruv a real person?", "क्या ध्रुव असली व्यक्ति है?"), bi("No. Dhruv is an AI that explains your chart in plain words.", "नहीं। यह एक AI है जो आपकी कुंडली सरल शब्दों में समझाता है।")),
-       (bi("How many messages can I send?", "मैं कितने संदेश भेज सकता हूँ?"), bi("There is a daily message limit.", "रोज़ के संदेशों की एक सीमा है।")),
+       (bi("How many messages can I send?", "मैं कितने संदेश भेज सकता हूँ?"), bi("Free use has a daily message limit. With Premium, there is no daily limit.", "मुफ़्त में रोज़ के संदेशों की सीमा है। प्रीमियम में रोज़ की कोई सीमा नहीं है।")),
        (bi("Can I ask about someone else?", "क्या मैं किसी और के बारे में पूछ सकता हूँ?"), bi("Yes, if you have saved their birth details as a profile, you can start a chat about that profile.", "हाँ, यदि आपने उनकी जन्म जानकारी को प्रोफ़ाइल के रूप में सहेजा है, तो आप उस प्रोफ़ाइल के बारे में चैट शुरू कर सकते हैं।"))]),
 
  dict(slug="sounds", name=bi("Sleep and focus sounds", "नींद और फ़ोकस ध्वनियाँ"),
