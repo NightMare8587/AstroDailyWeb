@@ -16,6 +16,7 @@ EMAIL = "support@astrodaily.co.in"
 PLAY = {"en": "https://play.google.com/store/apps/details?id=com.consumers.astrodaily&hl=en_IN", "hi": "https://play.google.com/store/apps/details?id=com.consumers.astrodaily&hl=hi"}
 LASTMOD = "2027-01-01"  # change together with UPDATED when page text changes
 UPDATED = {"en": "1 January 2027", "hi": "1 जनवरी 2027"}
+PRIVACY_UPDATED = {"en": "2 January 2027", "hi": "2 जनवरी 2027"}  # the privacy page alone
 
 from design import CSS, ELEMENT_HUES, GLYPHS, PLANET_ORBS, VS, icon
 from business import BUSINESS
@@ -163,7 +164,7 @@ def doc(lang, slug):
     for other in DOC_SLUGS:
         body = body.replace(f'href="{other}.html"', f'href="{L(lang)}/{other}.html"')
     body = body.replace("{email}", EMAIL).replace("{play}", PLAY[lang])
-    return page(lang, f"{slug}.html", f"{title} · AstroDaily", title, f'<h1>{escape(title)}</h1><p class="meta">{label} {UPDATED[lang]}</p>{body}')
+    return page(lang, f"{slug}.html", f"{title} · AstroDaily", title, f'<h1>{escape(title)}</h1><p class="meta">{label} {(PRIVACY_UPDATED if slug == "privacy" else UPDATED)[lang]}</p>{body}')
 
 
 def planet_page(lang, p):
